@@ -1,0 +1,60 @@
+# Informe de pruebas · ¡Clavado!
+
+Ejecutado el 28/11/2026 contra Supabase `chispa` real. `npm run test:e2e` → **19 de 19 pasan**
+(Chromium + WebKit, el motor de Safari/iPhone).
+
+## Reglas del servidor (`tests/api.spec.ts`, 9 pruebas)
+- Ajustes fuera de rango o inválidos se corrigen (rondas 3–20, tiempos 0,05 s–5 min, máx ≥ mín).
+- Puntos por puesto con empates (1, 2, 2), bonus ¡Clavado! (+3), nulo y "no paró" con 0 puntos.
+- Durante la cuenta nadie recibe tiempos ajenos (ni `round_results` ni los números en la respuesta).
+- Enviar tarde no cambia nada; "Siguiente ronda" con doble toque simultáneo avanza una sola vez.
+- Por precisión + sin pasarse: 2010 ms sobre 2000 → detrás y 0 puntos; 1990 ms → 100 + 25.
+- Todos a la vez: no se puede enviar antes del 0; Listo idempotente; "Empezar ya"; 0 a +3,5 s;
+  plazo = 0 + objetivo × 3 + 10 s.
+- Eliminación: caen los empatados en el último puesto; si caerían todos, no cae nadie; quien entra tarde
+  mira; ranking por aguante.
+- Rey del tiempo (elige el ganador; otros no pueden; se limita al rango) y por turnos (orden de llegada;
+  expulsar a quien elige → tiempo al azar).
+- Escalera: tiempos crecientes y redondeados a décimas.
+- PIN: recuperar jugador y anfitrión; bloqueo tras 5 fallos (incluso con el PIN bueno).
+- Las tablas `clv_*` no se pueden leer con la clave pública ni llamar a funciones internas.
+
+## Partida completa (`tests/game.spec.ts`)
+1 anfitrión + 5 jugadores en navegadores separados, móviles de 390×844 y 375×667:
+- Ajustes desde la interfaz (rango, milésimas, rondas con el botón "−" pulsado rápido, tema Navidad) y
+  los jugadores ven el resumen.
+- **El 0 cae a la vez en los 6 móviles: diferencia máxima < 150 ms** (normalmente < 30 ms).
+- **Lo medido coincide con el instante real del toque al milisegundo (±5 ms)**.
+- Un jugador recarga en plena pantalla gris: vuelve al gris y su tiempo se mide desde el 0 real.
+- "Empezar ya" con alguien sin pulsar Listo; cerrar la ronda con alguien sin parar → "No paró".
+- Puntos de cada puesto contra cálculo manual; la tarjeta de cada uno coincide con el servidor;
+  totales del final = suma de las rondas; premios visibles; "Jugar otra vez" vuelve a la sala.
+
+## Modos (`tests/modes.spec.ts`)
+- **A su ritmo**: toca para empezar y parar; recarga a mitad y sigue contando desde su inicio;
+  un toque real con ratón mide 1,5 s ± 0,3 s.
+- **Rey del tiempo**: el ganador ve el selector, los demás "Ana está eligiendo…"; atajos y +/−
+  limitados al rango; el resto ve "🐻 Ana ha elegido: 2,9 s".
+- **Eliminación**: cae el peor; el eliminado ve "Están contando…" y nunca el gris; final "¡Último en pie!".
+- **Nulo** al cambiar de app; **llegar tarde** (mira esta ronda, juega la siguiente); **recuperar** a un
+  jugador en otro navegador con el PIN del anfitrión.
+
+## Carga en tiempo real (`node scripts/stress.mjs 30 3`)
+30 clientes independientes, cada uno con su WebSocket, 3 rondas "todos a la vez":
+- Margen antes del 0: **el móvil más lento se entera ≥ 3,19 s antes** (de 3,5 s) → todos ven el 3-2-1.
+- Resultados en todos los móviles: **< 0,2 s** tras el último toque.
+- 0 errores de RPC, 0 errores de canal, 30 de 30 en la pantalla final.
+
+## Fallos encontrados y corregidos
+- Al pulsar "−" rondas varias veces rápido, una respuesta antigua del servidor pisaba el valor (quedaba
+  4 en vez de 3). Ahora los cambios van en fila y no se pisan mientras hay cambios en vuelo.
+- En Safari, recargar la página en plena cuenta avisaba de "segundo plano" e intentaba marcar el intento
+  como nulo. Ahora `pagehide`/`beforeunload` distinguen recargar de cambiar de app.
+- La prueba medía la latencia de Playwright (hasta 0,5 s con 6 WebKit) en vez de la app: el toque se
+  lanza ahora desde dentro de la página y se compara con el instante real.
+
+## Lo que no se puede probar aquí
+- Móviles físicos distintos (relojes distintos): el desfase se mide contra el servidor; en el mismo
+  ordenador todos comparten reloj, así que la sincronización entre dispositivos reales solo se comprobó
+  por cálculo (la medida de cada móvil no depende de ella, solo el instante del 0).
+- Sonido y vibración (los navegadores automáticos no los reproducen).
