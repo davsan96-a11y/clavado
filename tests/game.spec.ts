@@ -81,12 +81,13 @@ test('partida completa todos a la vez: 1 anfitrión + 5 jugadores', async ({ bro
 
   // El 0 cae a la vez en todos los móviles (mismo ordenador: mismo reloj)
   const zeros = [...measured.map((m) => m.zeroEpoch), daniZeroBefore, daniTap.zeroEpoch];
-  expect(Math.max(...zeros) - Math.min(...zeros)).toBeLessThan(150);
-  // Lo medido es el instante real del toque desde el 0 (sin latencia de red), al milisegundo
+  console.log(`0 entre móviles: ${Math.round(Math.max(...zeros) - Math.min(...zeros))} ms de diferencia`);
+  expect(Math.max(...zeros) - Math.min(...zeros), 'el 0 no cae a la vez en todos los móviles').toBeLessThan(80);
+  // Lo medido es el instante real del toque desde el 0 (sin latencia de red), al milisegundo.
+  // (Si el robot toca tarde por carga de CPU, `actual` lo refleja: eso no es fallo de la app.)
   [...delays.values()].forEach((d, i) => {
-    expect(Math.abs(measured[i].elapsed - measured[i].actual)).toBeLessThanOrEqual(5);
-    expect(measured[i].elapsed).toBeGreaterThanOrEqual(d);
-    expect(measured[i].elapsed).toBeLessThan(d + 60);
+    expect(Math.abs(measured[i].elapsed - measured[i].actual), 'medida distinta del toque real').toBeLessThanOrEqual(5);
+    expect(measured[i].elapsed, 'toque antes de tiempo').toBeGreaterThanOrEqual(d);
   });
   // Dani recargó en pleno gris y su intento sigue valiendo (recargar no es "salir de la app")
   expect(Math.abs(daniTap.elapsed - daniTap.actual)).toBeLessThanOrEqual(5);
@@ -107,9 +108,13 @@ test('partida completa todos a la vez: 1 anfitrión + 5 jugadores', async ({ bro
   const r1 = await stateOf(ana, code);
   const sorted = [...r1.round_results].sort((a: any, b: any) => Math.abs(a.err_ms) - Math.abs(b.err_ms));
   const table = [10, 8, 6, 5, 4, 3];
-  sorted.forEach((r: any, i: number) => {
-    const thr = Math.min(250, Math.max(20, target * 0.01));
-    expect(r.points, `puesto ${i + 1}`).toBe(table[i] + (Math.abs(r.err_ms) <= thr ? 3 : 0));
+  const thr = Math.min(250, Math.max(20, target * 0.01));
+  console.log('errores ronda 1:', sorted.map((r: any) => r.err_ms).join(', '));
+  sorted.forEach((r: any) => {
+    // Puesto de competición: 1 + cuántos tienen menos error (los empatados comparten puesto y puntos)
+    const rank = 1 + sorted.filter((o: any) => Math.abs(o.err_ms) < Math.abs(r.err_ms)).length;
+    expect(r.rank, `puesto con error ${r.err_ms}`).toBe(rank);
+    expect(r.points, `puntos con error ${r.err_ms}`).toBe(table[rank - 1] + (Math.abs(r.err_ms) <= thr ? 3 : 0));
   });
   // Lo que ve cada uno en su tarjeta coincide con el servidor
   const anaRes = r1.round_results.find((r: any) => r.player_id === ana.id);

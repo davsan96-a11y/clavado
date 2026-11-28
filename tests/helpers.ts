@@ -115,7 +115,14 @@ export async function shot(p: P, name: string) {
  * Devuelve lo medido y cuándo se tocó de verdad.
  */
 export async function tapAfter(p: P, delay: number) {
-  await expect(p.page.getByTestId('gray-screen')).toBeVisible({ timeout: 20000 });
+  try {
+    await expect(p.page.getByTestId('gray-screen')).toBeVisible({ timeout: 20000 });
+  } catch (e) {
+    // Diagnóstico: cuándo vio este móvil cada estado
+    const log = p.states.slice(-12).map((s) => `${s.phase}:${s.round} v${s.version} now=${s.server_now} go=${s.go_at}`);
+    console.log(`[${p.name}] sin pantalla gris. Últimos estados:\n  ${log.join('\n  ')}`);
+    throw e;
+  }
   const r = await p.page.evaluate(async (d) => {
     const w = window as any;
     while (!w.__clvDebug?.zeroPerf) await new Promise((x) => setTimeout(x, 5));
@@ -131,8 +138,12 @@ export async function tapAfter(p: P, delay: number) {
     return { tappedAt, zeroPerf: w.__clvDebug.zeroPerf as number };
   }, delay);
   await expect(p.page.getByTestId('done-screen')).toBeVisible();
-  const dbg = await p.page.evaluate(() => (window as any).__clvDebug as { elapsed: number; zeroEpoch: number });
-  return { ...dbg, actual: r.tappedAt - r.zeroPerf };
+  // El 0 puede corregirse al tocar (móvil recién recargado): se compara con el 0 definitivo
+  await p.page.waitForFunction(() => (window as any).__clvDebug?.elapsed !== undefined);
+  const dbg = await p.page.evaluate(
+    () => (window as any).__clvDebug as { elapsed: number; zeroEpoch: number; zeroPerf: number },
+  );
+  return { ...dbg, actual: r.tappedAt - dbg.zeroPerf };
 }
 
 export async function phaseOf(p: P) {

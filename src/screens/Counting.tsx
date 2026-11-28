@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { serverToPerf } from '../lib/clock';
+import { isSynced, serverToPerf, syncClock } from '../lib/clock';
 import { beep, vibrate } from '../lib/sound';
 import { roundLabel } from '../lib/game';
 import { DoneScreen, GrayScreen, debugMark, useSubmit } from '../components/Blind';
@@ -54,7 +54,8 @@ export function Counting({ state, session, run, refresh }: PhaseProps) {
         raf = requestAnimationFrame(tick);
         return;
       }
-      frozen.current = true;
+      // Si aún no hay medida buena del reloj (p. ej. recién recargado), el 0 se recalcula al tocar
+      frozen.current = isSynced();
       debugMark({ zeroPerf: zero.current, zeroEpoch: performance.timeOrigin + zero.current });
       if (rem > -1000 && sound) {
         beep(990, 260, 0.3);
@@ -78,14 +79,20 @@ export function Counting({ state, session, run, refresh }: PhaseProps) {
   }, [view, target]);
 
   const onTap = useCallback(
-    (t: number) => {
-      const elapsed = Math.max(1, Math.round(t - zero.current));
-      debugMark({ elapsed, tapPerf: t });
+    async (t: number) => {
       setView('done');
       if (sound) vibrate(30);
+      if (!frozen.current) {
+        // El instante del toque (t) ya está fijado; solo falta saber bien dónde cayó el 0
+        await syncClock();
+        zero.current = serverToPerf(goAt);
+        frozen.current = true;
+      }
+      const elapsed = Math.max(1, Math.round(t - zero.current));
+      debugMark({ elapsed, tapPerf: t, zeroPerf: zero.current, zeroEpoch: performance.timeOrigin + zero.current });
       submit(elapsed, 'ok');
     },
-    [submit, sound],
+    [submit, sound, goAt],
   );
 
   const onHidden = useCallback(() => {

@@ -53,3 +53,6 @@ export function serverToPerf(serverMs: number) {
 }
 
 export const clockInfo = () => ({ offset, bestRtt });
+
+/** ¿Hay ya una medida buena del reloj (no solo la estimación de get_state)? */
+export const isSynced = () => bestRtt < Infinity;

@@ -3,7 +3,7 @@
 Juego para el móvil (sin instalar nada): sale un tiempo, todos lo cuentan mentalmente con la pantalla
 apagada y gana quien más se acerca.
 
-**URL pública:** _(se rellena al publicar)_
+**URL pública:** https://davsan96-a11y.github.io/clavado/
 
 ## Cómo se juega
 

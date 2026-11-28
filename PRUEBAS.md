@@ -23,7 +23,8 @@ Ejecutado el 28/11/2026 contra Supabase `chispa` real. `npm run test:e2e` → **
 1 anfitrión + 5 jugadores en navegadores separados, móviles de 390×844 y 375×667:
 - Ajustes desde la interfaz (rango, milésimas, rondas con el botón "−" pulsado rápido, tema Navidad) y
   los jugadores ven el resumen.
-- **El 0 cae a la vez en los 6 móviles: diferencia máxima < 150 ms** (normalmente < 30 ms).
+- **El 0 cae a la vez en los 6 móviles, incluido el que recarga: diferencia máxima < 80 ms**
+  (medido: 4–10 ms en todas las ejecuciones).
 - **Lo medido coincide con el instante real del toque al milisegundo (±5 ms)**.
 - Un jugador recarga en plena pantalla gris: vuelve al gris y su tiempo se mide desde el 0 real.
 - "Empezar ya" con alguien sin pulsar Listo; cerrar la ronda con alguien sin parar → "No paró".
@@ -50,8 +51,18 @@ Ejecutado el 28/11/2026 contra Supabase `chispa` real. `npm run test:e2e` → **
   4 en vez de 3). Ahora los cambios van en fila y no se pisan mientras hay cambios en vuelo.
 - En Safari, recargar la página en plena cuenta avisaba de "segundo plano" e intentaba marcar el intento
   como nulo. Ahora `pagehide`/`beforeunload` distinguen recargar de cambiar de app.
+- Quien recargaba en plena pantalla gris fijaba el 0 con una estimación aproximada del reloj (antes de
+  terminar la medida buena): su tiempo salía ~120 ms desviado. Ahora, si el 0 se fijó sin medida buena,
+  se recalcula con ella al tocar (el instante del toque ya está guardado). Diferencia: 120 ms → 4–10 ms.
+- La prueba de puntos no contemplaba empates (el servidor sí): ahora calcula puestos de competición.
 - La prueba medía la latencia de Playwright (hasta 0,5 s con 6 WebKit) en vez de la app: el toque se
   lanza ahora desde dentro de la página y se compara con el instante real.
+
+## Pendiente de vigilar
+- Una vez (de ~20 ejecuciones de la partida completa) un móvil recibió la cuenta atrás de la ronda 3 con
+  más de 15 s de retraso y le salió directamente "Se acabó el tiempo". No se ha vuelto a reproducir en
+  12 ejecuciones más; la prueba ahora imprime los últimos estados de ese móvil si vuelve a pasar. Si pasara
+  de verdad en una partida, el anfitrión puede cerrar la ronda y seguir.
 
 ## Lo que no se puede probar aquí
 - Móviles físicos distintos (relojes distintos): el desfase se mide contra el servidor; en el mismo
