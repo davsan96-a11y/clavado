@@ -18,6 +18,17 @@ import { HostBar, HostButton, Logo, QrCode, useUi } from '../components/ui';
 import { GameFooter } from '../components/GameFooter';
 import type { PhaseProps } from './Game';
 
+/**
+ * Cambios de ajustes y preguntas que aún no han llegado al servidor. "Empezar" los espera: si no, al
+ * tocar una opción y empezar enseguida, la partida arrancaba con la opción anterior.
+ */
+let pendingChanges: Promise<unknown> = Promise.resolve();
+function queueChange<T>(fn: () => Promise<T>): Promise<T> {
+  const p = pendingChanges.then(fn);
+  pendingChanges = p.catch(() => {});
+  return p;
+}
+
 export function Lobby(props: PhaseProps) {
   const { state, session, run } = props;
   const { confirm } = useUi();
@@ -75,7 +86,12 @@ export function Lobby(props: PhaseProps) {
 
       {host && (
         <HostBar pin={state.host_pin}>
-          <HostButton onClick={() => run(() => api.start(session))}>
+          <HostButton
+            onClick={async () => {
+              await pendingChanges;
+              await run(() => api.start(session));
+            }}
+          >
             Empezar · {gameInfo(state.settings.game).name}
           </HostButton>
         </HostBar>
@@ -126,7 +142,6 @@ function SettingsSummary({ state }: PhaseProps) {
 function SettingsEditor({ state, session, run, refresh }: PhaseProps) {
   const [s, setS] = useState<Settings>(state.settings);
   const pending = useRef(0);
-  const chain = useRef<Promise<unknown>>(Promise.resolve());
   // Lo del servidor manda (p. ej. otro móvil anfitrión), salvo mientras hay cambios nuestros en vuelo:
   // una respuesta antigua no debe pisar lo que se acaba de tocar.
   useEffect(() => {
@@ -137,12 +152,10 @@ function SettingsEditor({ state, session, run, refresh }: PhaseProps) {
   const update = (patch: Partial<Settings>) => {
     setS((cur) => ({ ...cur, ...patch }));
     pending.current++;
-    chain.current = chain.current
-      .then(() => run(() => api.updateSettings(session, patch)))
-      .finally(() => {
-        pending.current--;
-        if (pending.current === 0) refresh();
-      });
+    queueChange(() => run(() => api.updateSettings(session, patch))).finally(() => {
+      pending.current--;
+      if (pending.current === 0) refresh();
+    });
   };
 
   const g = s.game;
@@ -384,7 +397,6 @@ function QuestionsEditor({
   const [a, setA] = useState('');
   const [u, setU] = useState('');
   const pending = useRef(0);
-  const chain = useRef<Promise<unknown>>(Promise.resolve());
   // Como en los ajustes: mientras hay cambios en vuelo, una respuesta antigua no pisa la lista
   useEffect(() => {
     if (pending.current === 0) setList(state.questions ?? []);
@@ -393,11 +405,9 @@ function QuestionsEditor({
   const save = (next: CustomQuestion[]) => {
     setList(next);
     pending.current++;
-    chain.current = chain.current
-      .then(() => run(() => api.setQuestions(session, next)))
-      .finally(() => {
-        pending.current--;
-      });
+    queueChange(() => run(() => api.setQuestions(session, next))).finally(() => {
+      pending.current--;
+    });
   };
   const add = () => {
     // "3,49" o "3.49" → 3,49; "12.000" (miles) → 12000
