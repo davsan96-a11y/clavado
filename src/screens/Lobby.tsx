@@ -1,9 +1,19 @@
 import { useEffect, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
 import { api } from '../lib/api';
-import { MODES, PRECISIONS, RANGE_PRESETS, isElimination, modeInfo } from '../lib/game';
+import {
+  GAMES,
+  MODES,
+  PRECISIONS,
+  RANGE_PRESETS,
+  effectiveMode,
+  gameInfo,
+  isElimination,
+  modeInfo,
+  modesFor,
+} from '../lib/game';
 import { humanTime, parseSeconds, secondsText } from '../lib/time';
-import type { Settings } from '../lib/types';
+import type { CustomQuestion, Settings } from '../lib/types';
 import { HostBar, HostButton, Logo, QrCode, useUi } from '../components/ui';
 import { GameFooter } from '../components/GameFooter';
 import type { PhaseProps } from './Game';
@@ -57,7 +67,7 @@ export function Lobby(props: PhaseProps) {
         </ul>
       </div>
 
-      {host ? <SettingsEditor {...props} /> : <SettingsSummary s={state.settings} />}
+      {host ? <SettingsEditor {...props} /> : <SettingsSummary {...props} />}
 
       {!host && <p className="center muted waiting-dots">Esperando a que el anfitrión empiece</p>}
 
@@ -65,29 +75,49 @@ export function Lobby(props: PhaseProps) {
 
       {host && (
         <HostBar pin={state.host_pin}>
-          <HostButton onClick={() => run(() => api.start(session))}>Empezar partida</HostButton>
+          <HostButton onClick={() => run(() => api.start(session))}>
+            Empezar · {gameInfo(state.settings.game).name}
+          </HostButton>
         </HostBar>
       )}
     </div>
   );
 }
 
-function SettingsSummary({ s }: { s: Settings }) {
-  const m = modeInfo(s.mode);
+function SettingsSummary({ state }: PhaseProps) {
+  const s = state.settings;
+  const g = gameInfo(s.game);
+  const m = modeInfo(effectiveMode(s));
   return (
-    <div className="card">
-      <span className="label">Así se va a jugar</span>
+    <div className="card" data-testid="settings-summary">
+      <span className="label">Vamos a jugar a</span>
       <p className="summary-mode">
-        <span className="mode-icon">{m.icon}</span> <b>{m.name}</b> · {m.desc.toLowerCase()}
+        <span className="mode-icon">{g.icon}</span> <b>{g.name}</b>
       </p>
+      <p className="muted small">{g.howto}</p>
       <div className="chips-row">
-        <span className="chip">{s.start === 'together' ? '3, 2, 1… todos a la vez' : 'Cada uno a su ritmo'}</span>
-        {!isElimination(s) && <span className="chip">{s.rounds} rondas</span>}
-        <span className="chip">
-          De {humanTime(s.min_ms)} a {humanTime(s.max_ms)}
-        </span>
-        {s.no_over && <span className="chip">Sin pasarse</span>}
-        <span className="chip">{s.scoring === 'position' ? 'Puntos por puesto' : 'Puntos por precisión'}</span>
+        {effectiveMode(s) !== 'classic' && (
+          <span className="chip">
+            {m.icon} {m.name}
+          </span>
+        )}
+        {s.game === 'blind' && (
+          <span className="chip">{s.start === 'together' ? '3, 2, 1… todos a la vez' : 'Cada uno a su ritmo'}</span>
+        )}
+        {!isElimination(s) && <span className="chip">{state.total_rounds} rondas</span>}
+        {s.game === 'blind' && (
+          <span className="chip">
+            De {humanTime(s.min_ms)} a {humanTime(s.max_ms)}
+          </span>
+        )}
+        {s.game === 'blind' && s.clock !== 'hidden' && (
+          <span className="chip">{s.clock === 'fade' ? 'Cronómetro que se oculta' : 'Cronómetro visible'}</span>
+        )}
+        {s.game === 'guess' && (
+          <span className="chip">{s.source === 'years' ? '¿En qué año…?' : 'Preguntas del anfitrión'}</span>
+        )}
+        {s.game === 'auction' && <span className="chip">Bolsa de {humanTime(s.bank_ms)}</span>}
+        {s.no_over && (s.game === 'blind' || s.game === 'guess') && <span className="chip">Sin pasarse</span>}
       </div>
     </div>
   );
@@ -115,122 +145,212 @@ function SettingsEditor({ state, session, run, refresh }: PhaseProps) {
       });
   };
 
+  const g = s.game;
+  const modes = MODES.filter((m) => modesFor(g).includes(m.id));
+  const mode = modesFor(g).includes(s.mode) ? s.mode : 'classic';
+
   return (
     <>
       <div className="card">
-        <span className="label">Modo de juego</span>
-        <div className="mode-grid" role="radiogroup" aria-label="Modo de juego">
-          {MODES.map((m) => (
+        <span className="label">Juego</span>
+        <div className="mode-grid" role="radiogroup" aria-label="Juego">
+          {GAMES.map((x) => (
             <button
-              key={m.id}
+              key={x.id}
               role="radio"
-              aria-checked={s.mode === m.id}
-              className={`mode-btn ${s.mode === m.id ? 'is-on' : ''}`}
-              onClick={() => s.mode !== m.id && update({ mode: m.id })}
+              aria-checked={g === x.id}
+              className={`mode-btn game-btn ${g === x.id ? 'is-on' : ''}`}
+              onClick={() => g !== x.id && update({ game: x.id })}
             >
-              <span className="mode-icon">{m.icon}</span>
-              <b>{m.name}</b>
-              <span className="small muted">{m.desc}</span>
+              <span className="mode-icon">{x.icon}</span>
+              <b>{x.name}</b>
+              <span className="small muted">{x.desc}</span>
             </button>
           ))}
         </div>
+        <p className="muted small">{gameInfo(g).howto}</p>
       </div>
 
+      {modes.length > 1 && (
+        <div className="card">
+          <span className="label">Modo</span>
+          <div className="mode-grid" role="radiogroup" aria-label="Modo de juego">
+            {modes.map((m) => (
+              <button
+                key={m.id}
+                role="radio"
+                aria-checked={mode === m.id}
+                className={`mode-btn ${mode === m.id ? 'is-on' : ''}`}
+                onClick={() => mode !== m.id && update({ mode: m.id })}
+              >
+                <span className="mode-icon">{m.icon}</span>
+                <b>{m.name}</b>
+                <span className="small muted">
+                  {g === 'reflex' && m.id === 'elimination' ? 'El más lento de cada ronda queda fuera' : m.desc}
+                </span>
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
+
       <div className="card">
-        <Row label="Cómo se empieza">
-          <Seg
-            label="Cómo se empieza"
-            value={s.start}
-            options={[
-              ['together', 'Todos a la vez'],
-              ['solo', 'A su ritmo'],
-            ]}
-            onChange={(v) => update({ start: v as Settings['start'] })}
-          />
-        </Row>
-        <p className="muted small">
-          {s.start === 'together'
-            ? 'Cuenta atrás 3, 2, 1 en todos los móviles y la pantalla se apaga a la vez.'
-            : 'Cada uno toca para empezar a contar y vuelve a tocar para parar.'}
-        </p>
-        {!isElimination(s) && (
+        {g === 'blind' && (
+          <>
+            <Row label="Cómo se empieza">
+              <Seg
+                label="Cómo se empieza"
+                value={s.start}
+                options={[
+                  ['together', 'Todos a la vez'],
+                  ['solo', 'A su ritmo'],
+                ]}
+                onChange={(v) => update({ start: v as Settings['start'] })}
+              />
+            </Row>
+            <p className="muted small">
+              {s.start === 'together'
+                ? 'Cuenta atrás 3, 2, 1 en todos los móviles y la pantalla se apaga a la vez.'
+                : 'Cada uno toca para empezar a contar y vuelve a tocar para parar.'}
+            </p>
+          </>
+        )}
+        {!(isElimination({ ...s, mode })) && (
           <Row label="Rondas">
-            <Stepper
-              label="Rondas"
-              value={s.rounds}
-              min={3}
-              max={20}
-              onChange={(v) => update({ rounds: v })}
-            />
+            <Stepper label="Rondas" value={s.rounds} min={3} max={20} onChange={(v) => update({ rounds: v })} />
           </Row>
+        )}
+        {g === 'auction' && (
+          <>
+            <Row label="Bolsa de cada jugador">
+              <Seg
+                label="Bolsa de cada jugador"
+                value={String(s.bank_ms)}
+                options={[
+                  ['30000', '30 s'],
+                  ['60000', '60 s'],
+                  ['120000', '2 min'],
+                ]}
+                onChange={(v) => update({ bank_ms: Number(v) })}
+              />
+            </Row>
+            <p className="muted small">
+              Cada ronda se subasta un premio de 1 a 3 ⭐. Gana quien más estrellas tenga; si hay empate, quien
+              menos tiempo haya gastado.
+            </p>
+          </>
         )}
       </div>
 
-      <div className="card">
-        <span className="label">Tiempos</span>
-        <div className="chips-row">
-          {RANGE_PRESETS.map((p) => (
+      {g === 'blind' && (
+        <div className="card">
+          <span className="label">Tiempos</span>
+          <div className="chips-row">
+            {RANGE_PRESETS.map((p) => (
+              <button
+                key={p.label}
+                className={`chip chip-btn ${s.min_ms === p.min && s.max_ms === p.max ? 'chip-on' : ''}`}
+                onClick={() => update({ min_ms: p.min, max_ms: p.max })}
+              >
+                {p.label}
+              </button>
+            ))}
             <button
-              key={p.label}
-              className={`chip chip-btn ${s.min_ms === p.min && s.max_ms === p.max ? 'chip-on' : ''}`}
-              onClick={() => update({ min_ms: p.min, max_ms: p.max })}
+              className={`chip chip-btn ${s.min_ms === 10000 && s.max_ms === 10000 && s.clock === 'fade' ? 'chip-on' : ''}`}
+              onClick={() => update({ min_ms: 10000, max_ms: 10000, clock: 'fade', precision: 'ms', mode: 'classic' })}
             >
-              {p.label}
+              🔟 Reto del 10
             </button>
-          ))}
+          </div>
+          <div className="range-row">
+            <SecondsInput label="Mínimo" ms={s.min_ms} onCommit={(v) => update({ min_ms: v })} />
+            <span className="muted">a</span>
+            <SecondsInput label="Máximo" ms={s.max_ms} onCommit={(v) => update({ max_ms: v })} />
+            <span className="muted">seg</span>
+          </div>
+          <Row label="Precisión">
+            <Seg
+              label="Precisión"
+              value={s.precision}
+              options={PRECISIONS.map((p) => [p.id, p.label])}
+              onChange={(v) => update({ precision: v as Settings['precision'] })}
+            />
+          </Row>
+          <p className="muted small">
+            Ejemplo: {PRECISIONS.find((p) => p.id === s.precision)?.example}
+            {(mode === 'king' || mode === 'turns' || mode === 'host') &&
+              ' · quien elige puede poner cualquier tiempo dentro del rango'}
+          </p>
+          <Row label="Cronómetro">
+            <Seg
+              label="Cronómetro"
+              value={s.clock}
+              options={[
+                ['hidden', 'Oculto'],
+                ['fade', 'Se oculta a los 3 s'],
+                ['visible', 'Visible'],
+              ]}
+              onChange={(v) => update({ clock: v as Settings['clock'] })}
+            />
+          </Row>
+          <p className="muted small">
+            {s.clock === 'hidden'
+              ? 'Clásico: la pantalla se queda en gris y cuentas de cabeza.'
+              : s.clock === 'fade'
+                ? 'Ves los números correr y a los 3 segundos desaparecen (como el reto viral del 10).'
+                : 'Ves el cronómetro todo el rato: gana quien lo pare más cerca.'}
+          </p>
         </div>
-        <div className="range-row">
-          <SecondsInput label="Mínimo" ms={s.min_ms} onCommit={(v) => update({ min_ms: v })} />
-          <span className="muted">a</span>
-          <SecondsInput label="Máximo" ms={s.max_ms} onCommit={(v) => update({ max_ms: v })} />
-          <span className="muted">seg</span>
-        </div>
-        <Row label="Precisión">
-          <Seg
-            label="Precisión"
-            value={s.precision}
-            options={PRECISIONS.map((p) => [p.id, p.label])}
-            onChange={(v) => update({ precision: v as Settings['precision'] })}
-          />
-        </Row>
-        <p className="muted small">
-          Ejemplo: {PRECISIONS.find((p) => p.id === s.precision)?.example}
-          {(s.mode === 'king' || s.mode === 'turns' || s.mode === 'host') &&
-            ' · quien elige puede poner cualquier tiempo dentro del rango'}
-        </p>
-      </div>
+      )}
 
-      <div className="card">
-        <span className="label">Puntuación</span>
-        <Row label="Puntos">
-          <Seg
-            label="Puntos"
-            value={s.scoring}
-            options={[
-              ['position', 'Por puesto'],
-              ['precision', 'Por precisión'],
-            ]}
-            onChange={(v) => update({ scoring: v as Settings['scoring'] })}
+      {g === 'guess' && <QuestionsEditor state={state} session={session} run={run} s={s} update={update} />}
+
+      {(g === 'blind' || g === 'guess') && (
+        <div className="card">
+          <span className="label">Puntuación</span>
+          {g === 'blind' && (
+            <>
+              <Row label="Puntos">
+                <Seg
+                  label="Puntos"
+                  value={s.scoring}
+                  options={[
+                    ['position', 'Por puesto'],
+                    ['precision', 'Por precisión'],
+                  ]}
+                  onChange={(v) => update({ scoring: v as Settings['scoring'] })}
+                />
+              </Row>
+              <p className="muted small">
+                {s.scoring === 'position'
+                  ? '10, 8, 6, 5, 4, 3, 2 y 1 punto según el puesto en cada ronda.'
+                  : 'Hasta 100 puntos por ronda según lo cerca que te quedes.'}
+              </p>
+            </>
+          )}
+          {g === 'guess' && <p className="muted small">10, 8, 6, 5, 4, 3, 2 y 1 punto según lo cerca que te quedes.</p>}
+          <Toggle
+            label="Sin pasarse"
+            hint={
+              g === 'guess'
+                ? 'Quien diga un número mayor que la respuesta queda detrás'
+                : 'Quien se pasa del tiempo queda detrás de todos los que no se pasan'
+            }
+            on={s.no_over}
+            onChange={(v) => update({ no_over: v })}
           />
-        </Row>
-        <p className="muted small">
-          {s.scoring === 'position'
-            ? '10, 8, 6, 5, 4, 3, 2 y 1 punto según el puesto en cada ronda.'
-            : 'Hasta 100 puntos por ronda según lo cerca que te quedes.'}
-        </p>
-        <Toggle
-          label="Sin pasarse"
-          hint="Quien se pasa del tiempo queda detrás de todos los que no se pasan"
-          on={s.no_over}
-          onChange={(v) => update({ no_over: v })}
-        />
-        <Toggle
-          label="Bonus ¡Clavado!"
-          hint={`Si lo clavas (error ≤ 1 %): +${s.scoring === 'position' ? 3 : 25} puntos`}
-          on={s.bonus}
-          onChange={(v) => update({ bonus: v })}
-        />
-      </div>
+          <Toggle
+            label="Bonus ¡Clavado!"
+            hint={
+              g === 'guess'
+                ? 'Si aciertas el número exacto: +3 puntos'
+                : `Si lo clavas (error ≤ 1 %): +${s.scoring === 'position' ? 3 : 25} puntos`
+            }
+            on={s.bonus}
+            onChange={(v) => update({ bonus: v })}
+          />
+        </div>
+      )}
 
       <div className="card">
         <span className="label">Ambiente</span>
@@ -248,6 +368,126 @@ function SettingsEditor({ state, session, run, refresh }: PhaseProps) {
         </Row>
       </div>
     </>
+  );
+}
+
+/** Origen de las preguntas y editor de preguntas propias (solo el anfitrión ve las respuestas) */
+function QuestionsEditor({
+  state,
+  session,
+  run,
+  s,
+  update,
+}: Pick<PhaseProps, 'state' | 'session' | 'run'> & { s: Settings; update: (p: Partial<Settings>) => void }) {
+  const [list, setList] = useState<CustomQuestion[]>(state.questions ?? []);
+  const [q, setQ] = useState('');
+  const [a, setA] = useState('');
+  const [u, setU] = useState('');
+  const pending = useRef(0);
+  const chain = useRef<Promise<unknown>>(Promise.resolve());
+  // Como en los ajustes: mientras hay cambios en vuelo, una respuesta antigua no pisa la lista
+  useEffect(() => {
+    if (pending.current === 0) setList(state.questions ?? []);
+  }, [state.questions]);
+
+  const save = (next: CustomQuestion[]) => {
+    setList(next);
+    pending.current++;
+    chain.current = chain.current
+      .then(() => run(() => api.setQuestions(session, next)))
+      .finally(() => {
+        pending.current--;
+      });
+  };
+  const add = () => {
+    // "3,49" o "3.49" → 3,49; "12.000" (miles) → 12000
+    const t = a.trim();
+    const n = Number(
+      t.includes(',') ? t.replace(/\./g, '').replace(',', '.') : /^\d{1,3}(\.\d{3})+$/.test(t) ? t.replace(/\./g, '') : t,
+    );
+    if (!q.trim() || a.trim() === '' || !Number.isFinite(n)) return;
+    save([...list, { q: q.trim(), a: n, u: u.trim() }]);
+    setQ('');
+    setA('');
+    setU('');
+  };
+
+  return (
+    <div className="card">
+      <span className="label">Preguntas</span>
+      <Row label="De dónde salen">
+        <Seg
+          label="De dónde salen las preguntas"
+          value={s.source}
+          options={[
+            ['years', '¿En qué año…?'],
+            ['custom', 'Las mías'],
+          ]}
+          onChange={(v) => update({ source: v as Settings['source'] })}
+        />
+      </Row>
+      {s.source === 'years' ? (
+        <p className="muted small">
+          76 preguntas de historia, deporte, cine y tecnología («¿En qué año cayó el Muro de Berlín?»). No se
+          repiten en la partida.
+        </p>
+      ) : (
+        <>
+          <p className="muted small">
+            Escribe preguntas con respuesta numérica: precios, edades, distancias, «¿cuántas lentejas hay en el
+            bote?»… Solo tú ves las respuestas. Se juega una ronda por pregunta (máx. {s.rounds}).
+          </p>
+          {list.length > 0 && (
+            <ol className="q-list" data-testid="question-list">
+              {list.map((x, i) => (
+                <li key={i}>
+                  <span className="q-text">{x.q}</span>
+                  <b className="mono">
+                    {Number(x.a).toLocaleString('es-ES')} {x.u}
+                  </b>
+                  <button
+                    className="kick"
+                    aria-label={`Quitar pregunta ${i + 1}`}
+                    onClick={() => save(list.filter((_, j) => j !== i))}
+                  >
+                    ×
+                  </button>
+                </li>
+              ))}
+            </ol>
+          )}
+          <input
+            className="input"
+            placeholder="¿Cuánto cuesta un kilo de turrón?"
+            aria-label="Pregunta"
+            value={q}
+            maxLength={140}
+            onChange={(e) => setQ(e.target.value)}
+          />
+          <div className="range-row">
+            <input
+              className="input"
+              placeholder="Respuesta"
+              aria-label="Respuesta"
+              inputMode="decimal"
+              value={a}
+              onChange={(e) => setA(e.target.value.replace(/[^0-9.,-]/g, ''))}
+            />
+            <input
+              className="input input-small"
+              placeholder="€, años…"
+              aria-label="Unidad"
+              value={u}
+              maxLength={12}
+              onChange={(e) => setU(e.target.value)}
+            />
+          </div>
+          <button className="btn btn-soft" onClick={add} disabled={!q.trim() || !a.trim() || list.length >= 30}>
+            Añadir pregunta ({list.length}/30)
+          </button>
+        </>
+      )}
+    </div>
   );
 }
 

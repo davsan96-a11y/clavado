@@ -4,7 +4,7 @@ import { navigate } from '../lib/router';
 import type { Session } from '../lib/types';
 import { useUi } from '../components/ui';
 
-export const EMOJIS_NEUTRAL = ['🦊', '🐻', '🐼', '🐷', '🐥', '🐸', '🐙', '🦉', '🐧', '🦁', '🐯', '🐨', '🦄', '🐢', '🚀', '⚡', '🍕', '🎸'];
+export const EMOJIS_NEUTRAL = ['🦊', '🐻', '🐼', '🐷', '🐥', '🐮', '🐰', '🐶', '🐱', '🐵', '🐸', '🐙', '🦉', '🐧', '🦁', '🐯', '🐨', '🦄', '🐢', '🚀', '⚡', '🍕', '🎸'];
 export const EMOJIS_XMAS = ['🎅', '🤶', '🦌', '⛄', '🎄', '🧝', '🎁', '⭐', '🔔', '🍪', '🕯️', '🧦'];
 const EMOJIS = [...EMOJIS_NEUTRAL, ...EMOJIS_XMAS];
 

@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import type { GameState, Session } from '../lib/types';
 import { api } from '../lib/api';
 import { playerById } from '../lib/game';
+import { formatTime } from '../lib/time';
 import { PlayerChip } from './ui';
 
 /** Instante del evento en el reloj de performance.now() (algunos navegadores antiguos dan otra base) */
@@ -21,8 +22,35 @@ export function debugMark(data: Record<string, number>) {
  * Pantalla gris lisa: sin reloj ni animaciones. Solo cuenta el primer dedo (pointerdown).
  * Si la app pasa a segundo plano mientras está visible, el intento es nulo.
  */
-export function GrayScreen({ onTap, onHidden }: { onTap: (t: number) => void; onHidden: () => void }) {
+export function GrayScreen({
+  onTap,
+  onHidden,
+  clock = 'hidden',
+  zeroRef,
+}: {
+  onTap: (t: number) => void;
+  onHidden: () => void;
+  /** Reto del 10: cronómetro visible, o que desaparece a los 3 s */
+  clock?: 'hidden' | 'fade' | 'visible';
+  zeroRef?: { current: number };
+}) {
   const done = useRef(false);
+  const digits = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (clock === 'hidden' || !zeroRef) return;
+    let raf = 0;
+    const loop = () => {
+      const el = performance.now() - zeroRef.current;
+      if (digits.current) {
+        const hide = clock === 'fade' && el >= 3000;
+        digits.current.textContent = hide ? '··:··.···' : formatTime(Math.max(0, el));
+        digits.current.classList.toggle('is-hidden', hide);
+      }
+      if (!done.current) raf = requestAnimationFrame(loop);
+    };
+    raf = requestAnimationFrame(loop);
+    return () => cancelAnimationFrame(raf);
+  }, [clock, zeroRef]);
   useEffect(() => {
     // Al recargar o cerrar la página también llega "hidden", pero antes llega `pagehide`: eso no es
     // cambiar de app, y al volver se sigue contando desde el 0 real.
@@ -58,7 +86,13 @@ export function GrayScreen({ onTap, onHidden }: { onTap: (t: number) => void; on
         onTap(eventTime(e));
       }}
       onContextMenu={(e) => e.preventDefault()}
-    />
+    >
+      {clock !== 'hidden' && (
+        <div className="live-clock" ref={digits} data-testid="live-clock">
+          00:00.000
+        </div>
+      )}
+    </div>
   );
 }
 
@@ -68,22 +102,35 @@ export function DoneScreen({
   voided,
   timeUp,
   spectator,
+  title,
+  icon,
+  note,
+  secret,
 }: {
   state: GameState;
   voided?: boolean;
   timeUp?: boolean;
   spectator?: boolean;
+  title?: string;
+  icon?: string;
+  note?: string;
+  /** Subasta: no se enseña quién ha soltado ya (faroles) */
+  secret?: boolean;
 }) {
   const participants = state.participant_ids ?? [];
   const done = state.done_ids ?? [];
   return (
     <div className="done-screen" data-testid="done-screen">
-      <div className="done-icon">{spectator ? '👀' : voided ? '🙈' : timeUp ? '⌛' : '✋'}</div>
+      <div className="done-icon">{icon ?? (spectator ? '👀' : voided ? '🙈' : timeUp ? '⌛' : '✋')}</div>
       <h1 className="done-title">
-        {spectator ? 'Están contando…' : voided ? 'Intento nulo' : timeUp ? 'Se acabó el tiempo' : '¡Hecho!'}
+        {title ??
+          (spectator ? 'Están jugando…' : voided ? 'Intento nulo' : timeUp ? 'Se acabó el tiempo' : '¡Hecho!')}
       </h1>
-      {voided && <p>Has salido de la app mientras contabas.</p>}
+      {voided && <p>Has salido de la app mientras jugabas.</p>}
+      {note && <p className="done-note">{note}</p>}
       <p className="done-sub">{spectator ? 'Esta ronda la miras' : 'Espera a los demás'}</p>
+      {secret ? null : (
+        <>
       <p className="done-count" data-testid="done-count">
         {done.length} de {participants.length} han terminado
       </p>
@@ -93,6 +140,8 @@ export function DoneScreen({
           return p ? <PlayerChip key={id} p={p} me={state.me_id} state={done.includes(id) ? 'on' : 'off'} /> : null;
         })}
       </div>
+        </>
+      )}
     </div>
   );
 }
@@ -102,7 +151,7 @@ export function DoneScreen({
  * (el servidor ignora envíos repetidos).
  */
 export function useSubmit(state: GameState, session: Session, refresh: () => Promise<void>) {
-  const pending = useRef<{ elapsed: number | null; status: 'ok' | 'void' } | null>(null);
+  const pending = useRef<{ elapsed: number | null; status: 'ok' | 'void' | 'early' } | null>(null);
   const serverPending = state.my_attempt?.status === 'pending';
   const serverPendingRef = useRef(serverPending);
   serverPendingRef.current = serverPending;
@@ -125,7 +174,7 @@ export function useSubmit(state: GameState, session: Session, refresh: () => Pro
     return () => window.clearInterval(t);
   }); // eslint-disable-line react-hooks/exhaustive-deps
 
-  return (elapsed: number | null, status: 'ok' | 'void') => {
+  return (elapsed: number | null, status: 'ok' | 'void' | 'early') => {
     pending.current = { elapsed, status };
     send();
   };

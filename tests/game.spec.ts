@@ -44,7 +44,7 @@ test('partida completa todos a la vez: 1 anfitrión + 5 jugadores', async ({ bro
   await shot(berto, '02-sala-jugador');
 
   // ───── Ronda 1: todos Listo, el último arranca la cuenta atrás
-  await hp.getByRole('button', { name: 'Empezar partida' }).click();
+  await hp.getByRole('button', { name: /^Empezar ·/ }).click();
   await waitPhase(all, 'target');
   await shot(ana, '03-objetivo');
   const s1 = await stateOf(host, code);

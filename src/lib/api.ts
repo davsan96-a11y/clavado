@@ -1,5 +1,5 @@
 import { createClient } from '@supabase/supabase-js';
-import type { GameState, Session, Settings } from './types';
+import type { CustomQuestion, GameState, Session, Settings } from './types';
 
 const url = import.meta.env.VITE_SUPABASE_URL as string;
 const key = import.meta.env.VITE_SUPABASE_ANON_KEY as string;
@@ -90,13 +90,17 @@ export const api = {
   now: () => rpc<number>('clv_now', {}, 4000),
   updateSettings: (s: Session, settings: Partial<Settings>) =>
     rpc('clv_update_settings', { ...who(s), p_settings: settings }),
+  setQuestions: (s: Session, questions: CustomQuestion[]) =>
+    rpc('clv_set_questions', { ...who(s), p_questions: questions }),
   start: (s: Session) => rpc('clv_start', who(s)),
+  answer: (s: Session, round: number, value: number) =>
+    rpc('clv_answer', { ...who(s), p_round: round, p_answer: value }),
   // p_round en todas: si la ronda ya no es la actual (doble toque, dos anfitriones), no hace nada
   chooseTime: (s: Session, round: number, ms: number) =>
     rpc('clv_choose_time', { ...who(s), p_round: round, p_target_ms: ms }),
   ready: (s: Session, round: number) => rpc('clv_ready', { ...who(s), p_round: round }),
   startNow: (s: Session, round: number) => rpc('clv_start_now', { ...who(s), p_round: round }),
-  submit: (s: Session, round: number, elapsed: number | null, status: 'ok' | 'void') =>
+  submit: (s: Session, round: number, elapsed: number | null, status: 'ok' | 'void' | 'early') =>
     rpc('clv_submit', { ...who(s), p_round: round, p_elapsed_ms: elapsed, p_status: status }),
   tick: (s: Session, round: number) => rpc('clv_tick', { ...who(s), p_round: round }),
   closeRound: (s: Session, round: number) => rpc('clv_close_round', { ...who(s), p_round: round }),

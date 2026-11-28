@@ -5,12 +5,21 @@ apagada y gana quien más se acerca.
 
 **URL pública:** https://davsan96-a11y.github.io/clavado/
 
+## Juegos
+
+| Juego | De qué va |
+|---|---|
+| ⏱️ **¡Clavado!** | Sale un tiempo; en el 0 la pantalla se apaga y cuentas de cabeza. Con *Cronómetro: se oculta a los 3 s* es el **Reto del 10** (botón 🔟 en la sala). |
+| ⚡ **Reflejos** | Pantalla roja que se pone verde en un momento al azar. Gana el más rápido; tocar antes es salida en falso. |
+| 🔢 **Adivina el número** | Pregunta con respuesta numérica: 76 «¿En qué año…?» o tus propias preguntas (precios, edades, «¿cuántas lentejas hay en el bote?»). Gana quien más se acerque. |
+| 💰 **Subasta de segundos** | Cada uno tiene una bolsa de segundos. Se subasta un premio de 1–3 ⭐: mantén el dedo; gana quien suelte el último, pero todos pagan lo que aguantaron. Las pujas no se ven hasta el final. |
+
 ## Cómo se juega
 
 1. El anfitrión abre la URL → **Crear sala** → nombre + icono. Sale el código de 4 letras, el QR y el
    **PIN de anfitrión**.
 2. El resto escanea el QR (o abre la URL y escribe el código), pone su nombre y elige icono.
-3. En la sala de espera el anfitrión elige:
+3. En la sala de espera el anfitrión elige el **juego** y sus opciones. En ¡Clavado!:
    - **Modo**: ⏱️ Clásico · 👑 Rey del tiempo (el ganador elige el siguiente) · 🔁 Por turnos ·
      🎙️ El anfitrión elige · 📈 Escalera · 💥 Eliminación.
    - **Cómo se empieza**: *Todos a la vez* (Listo → 3, 2, 1 → pantalla gris) o *A su ritmo* (cada uno toca
@@ -71,7 +80,7 @@ begin
   end loop;
 end $$;
 
-drop table if exists clv_attempts, clv_rounds, clv_room_signal cascade;
+drop table if exists clv_attempts, clv_rounds, clv_room_signal, clv_bank_years cascade;
 alter table if exists clv_rooms drop constraint if exists clv_rooms_chooser_fk;
 drop table if exists clv_players, clv_rooms cascade;
 ```

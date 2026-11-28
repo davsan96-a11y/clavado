@@ -2,9 +2,22 @@ export type Phase = 'lobby' | 'choosing' | 'target' | 'counting' | 'results' | '
 export type GameMode = 'classic' | 'king' | 'turns' | 'host' | 'ladder' | 'elimination';
 export type StartMode = 'together' | 'solo';
 export type Precision = 'seconds' | 'tenths' | 'ms';
-export type AttemptStatus = 'pending' | 'ok' | 'dnf' | 'void';
+export type AttemptStatus = 'pending' | 'ok' | 'dnf' | 'void' | 'early';
+export type GameKind = 'blind' | 'reflex' | 'guess' | 'auction';
+export interface CustomQuestion {
+  q: string;
+  a: number;
+  u?: string;
+}
 
 export interface Settings {
+  game: GameKind;
+  /** Clavado: cronómetro oculto (clásico), visible o que se oculta a los 3 s (Reto del 10) */
+  clock: 'hidden' | 'fade' | 'visible';
+  /** Adivina el número: banco de años o preguntas propias */
+  source: 'years' | 'custom';
+  /** Subasta: bolsa de tiempo de cada jugador */
+  bank_ms: number;
   mode: GameMode;
   start: StartMode;
   rounds: number;
@@ -29,10 +42,12 @@ export interface Player {
 
 export interface RoundResult {
   player_id: string;
-  elapsed_ms: number | null;
+  elapsed_ms?: number | null;
   err_ms: number | null;
+  answer?: number | null;
+  err_num?: number | null;
   status: AttemptStatus;
-  rank: number;
+  rank: number | null;
   points: number;
   clavado: boolean;
   over: boolean;
@@ -47,6 +62,8 @@ export interface Score {
   eliminated_round: number | null;
   played: number;
   clavados: number;
+  /** Subasta: tiempo gastado (solo en el final) */
+  spent?: number | null;
 }
 
 export interface GameState {
@@ -58,6 +75,12 @@ export interface GameState {
   me_id: string;
   settings: Settings;
   round: number;
+  total_rounds: number;
+  questions_count: number;
+  /** Solo el anfitrión, en la sala de espera */
+  questions?: CustomQuestion[];
+  /** Subasta: lo que me queda de bolsa */
+  my_bank_left?: number;
   players: Player[];
   host_pin?: string;
   // choosing
@@ -67,17 +90,30 @@ export interface GameState {
   // target / counting / results
   target_ms?: number;
   chosen_by?: string | null;
+  question?: string | null;
+  unit?: string | null;
+  prize?: number | null;
+  /** Adivina el número: la respuesta, solo en resultados */
+  answer?: number | null;
   started_at?: number;
   go_at?: number | null;
   deadline?: number | null;
   participant_ids?: string[];
   ready_ids?: string[];
   done_ids?: string[];
-  my_attempt?: { ready: boolean; status: AttemptStatus; elapsed_ms: number | null } | null;
+  my_attempt?: { ready: boolean; status: AttemptStatus; elapsed_ms: number | null; answer?: number | null } | null;
   // results / final
   round_results?: RoundResult[];
   scores?: Score[];
-  history?: { round: number; target_ms: number; results: RoundResult[] }[];
+  history?: {
+    round: number;
+    target_ms: number;
+    question?: string | null;
+    answer?: number | null;
+    unit?: string | null;
+    prize?: number | null;
+    results: RoundResult[];
+  }[];
 }
 
 export interface Session {

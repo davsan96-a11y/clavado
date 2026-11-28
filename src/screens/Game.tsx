@@ -11,6 +11,9 @@ import { Choosing } from './Choosing';
 import { Target } from './Target';
 import { Counting } from './Counting';
 import { SoloCounting } from './SoloCounting';
+import { ReflexCounting } from './ReflexCounting';
+import { GuessCounting } from './GuessCounting';
+import { AuctionCounting } from './AuctionCounting';
 import { Results } from './Results';
 import { Final } from './Final';
 
@@ -115,14 +118,22 @@ export function Game({ session, onSessionLost }: { session: Session; onSessionLo
     case 'target':
       screen = <Target key={state.round} {...props} />;
       break;
-    case 'counting':
+    case 'counting': {
+      const g = state.settings.game;
       screen =
-        state.settings.start === 'solo' ? (
+        g === 'reflex' ? (
+          <ReflexCounting key={state.round} {...props} />
+        ) : g === 'guess' ? (
+          <GuessCounting key={state.round} {...props} />
+        ) : g === 'auction' ? (
+          <AuctionCounting key={state.round} {...props} />
+        ) : state.settings.start === 'solo' ? (
           <SoloCounting key={state.round} {...props} />
         ) : (
           <Counting key={state.round} {...props} />
         );
       break;
+    }
     case 'results':
       screen = <Results key={state.round} {...props} />;
       break;

@@ -16,7 +16,7 @@ export default defineConfig({
   projects: [
     { name: 'chromium', use: { browserName: 'chromium' } },
     // Motor de Safari (iPhone): las partidas completas también se prueban aquí
-    { name: 'webkit', use: { browserName: 'webkit' }, testMatch: /(game|modes)\.spec\.ts/ },
+    { name: 'webkit', use: { browserName: 'webkit' }, testMatch: /(game|modes|games)\.spec\.ts/ },
   ],
   webServer: process.env.BASE_URL
     ? undefined

@@ -1,7 +1,7 @@
 # Informe de pruebas · ¡Clavado!
 
 Ejecutado el 28/11/2026 contra Supabase `chispa` real. `npm run test:e2e` → **19 de 19 pasan**
-(Chromium + WebKit, el motor de Safari/iPhone).
+(Chromium + WebKit, el motor de Safari/iPhone). Tras añadir los juegos nuevos: **31 de 31**.
 
 ## Reglas del servidor (`tests/api.spec.ts`, 9 pruebas)
 - Ajustes fuera de rango o inválidos se corrigen (rondas 3–20, tiempos 0,05 s–5 min, máx ≥ mín).
@@ -39,6 +39,18 @@ Ejecutado el 28/11/2026 contra Supabase `chispa` real. `npm run test:e2e` → **
 - **Eliminación**: cae el peor; el eliminado ve "Están contando…" y nunca el gris; final "¡Último en pie!".
 - **Nulo** al cambiar de app; **llegar tarde** (mira esta ronda, juega la siguiente); **recuperar** a un
   jugador en otro navegador con el PIN del anfitrión.
+
+## Juegos nuevos (`tests/games-api.spec.ts` y `tests/games.spec.ts`)
+- **Reflejos**: el verde llega entre 2,5 y 6 s; salida en falso aceptada y última; la reacción medida
+  coincide con el toque real (180 → 180 ms, 320 → 320 ms) en Chromium y Safari.
+- **Reto del 10**: el cronómetro corre visible y a los 3 s pasa a `··:··.···`; parar a 9,8 s da −0,200 s.
+- **Adivina el número**: la respuesta no viaja antes de tiempo; años sin repetir; *sin pasarse*; preguntas
+  propias con decimales y unidad («3,49 €» exacto = ¡Clavado!); solo el anfitrión ve las respuestas;
+  rondas = número de preguntas.
+- **Subasta**: gana quien más aguanta; empate arriba = nadie; puja limitada a la bolsa; los demás no ven
+  tu puja hasta el final; el final enseña todo lo gastado.
+- Fallo encontrado y corregido: al añadir dos preguntas seguidas, una respuesta antigua del servidor
+  vaciaba la lista y la segunda pisaba a la primera (mismo arreglo que en los ajustes).
 
 ## Carga en tiempo real (`node scripts/stress.mjs 30 3`)
 30 clientes independientes, cada uno con su WebSocket, 3 rondas "todos a la vez":

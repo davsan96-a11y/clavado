@@ -20,7 +20,7 @@ test('cada uno a su ritmo: toca para empezar y parar; recarga a mitad', async ({
   await joinRoom(bea, code);
   await setSettings(host, code, { start: 'solo', rounds: 3, min_ms: 1500, max_ms: 1500 });
   await expect(ana.page.getByText('Cada uno a su ritmo')).toBeVisible();
-  await host.page.getByRole('button', { name: 'Empezar partida' }).click();
+  await host.page.getByRole('button', { name: /^Empezar ·/ }).click();
   const all = [host, ana, bea];
   await waitPhase(all, 'counting');
   await expect(ana.page.getByTestId('start-zone')).toBeVisible();
@@ -70,7 +70,7 @@ test('rey del tiempo: el ganador elige el siguiente tiempo', async ({ browser })
   await host.page.getByRole('radio', { name: /Rey del tiempo/ }).click();
   await setSettings(host, code, { min_ms: 1000, max_ms: 3000, rounds: 3 });
   await expect(bea.page.getByText('Rey del tiempo')).toBeVisible();
-  await host.page.getByRole('button', { name: 'Empezar partida' }).click();
+  await host.page.getByRole('button', { name: /^Empezar ·/ }).click();
   const all = [host, ana, bea];
   await waitPhase(all, 'target');
   const t = (await stateOf(host, code)).target_ms as number;
@@ -106,7 +106,7 @@ test('eliminación: cae el peor hasta que queda uno; quien cae mira', async ({ b
   await joinRoom(bea, code);
   await host.page.getByRole('radio', { name: /Eliminación/ }).click();
   await setSettings(host, code, { min_ms: 1000, max_ms: 1000, start: 'together' });
-  await host.page.getByRole('button', { name: 'Empezar partida' }).click();
+  await host.page.getByRole('button', { name: /^Empezar ·/ }).click();
   const all = [host, ana, bea];
   await waitPhase(all, 'target');
   await expect(host.page.getByText('Ronda 1 · quedan 3')).toBeVisible();
@@ -124,7 +124,7 @@ test('eliminación: cae el peor hasta que queda uno; quien cae mira', async ({ b
   await Promise.all([
     tapAfter(host, 1300),
     tapAfter(ana, 1020),
-    expect(bea.page.getByText('Están contando…')).toBeVisible({ timeout: 10000 }),
+    expect(bea.page.getByText('Están jugando…')).toBeVisible({ timeout: 10000 }),
   ]);
   await expect(bea.page.getByTestId('gray-screen')).toHaveCount(0);
   await waitPhase(all, 'results');
@@ -143,7 +143,7 @@ test('intento nulo al salir de la app; llegar tarde; recuperar jugador con PIN',
   const ana = await newPlayer(browser, 'Ana', '🐻');
   await joinRoom(ana, code);
   await setSettings(host, code, { min_ms: 1500, max_ms: 1500, rounds: 3 });
-  await host.page.getByRole('button', { name: 'Empezar partida' }).click();
+  await host.page.getByRole('button', { name: /^Empezar ·/ }).click();
   await waitPhase([host, ana], 'target');
 
   // Llega alguien con la ronda empezada: mira esta y juega la siguiente
