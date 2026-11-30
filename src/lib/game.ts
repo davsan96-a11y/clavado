@@ -17,20 +17,10 @@ export const GAMES: { id: GameKind; input?: Settings['input']; icon: string; nam
   },
   {
     id: 'guess',
-    input: 'type',
     icon: '🔢',
     name: 'Adivina el número',
-    desc: 'Años o tus propias preguntas',
+    desc: 'Escribe la cifra o deslízala a ojo',
     howto: 'Sale una pregunta con respuesta numérica (¿en qué año…?, ¿cuánto cuesta…?). Escribe tu número: gana quien más se acerque.',
-  },
-  {
-    id: 'guess',
-    input: 'slider',
-    icon: '👁️',
-    name: 'A ojo',
-    desc: 'Desliza la barrita hasta la cifra',
-    howto:
-      'Sale una pregunta de cifras (¿cuántas toneladas de…?). Arrastra hacia arriba para ir a miles, millones… y hacia abajo para números pequeños. Gana quien más se acerque.',
   },
   {
     id: 'auction',

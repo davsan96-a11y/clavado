@@ -194,10 +194,11 @@ test('subasta: pujas ocultas, todos pagan y el final las enseña', async ({ brow
 test('a ojo: barrita que sube a millones y baja a unidades', async ({ browser }) => {
   const { host, code, others, all } = await setup(browser, [['Host', '🦊'], ['Ana', '🐷']], /Adivina el número/);
   const [ana] = others;
-  await host.page.getByRole('radio', { name: /A ojo/ }).click();
-  await expect(ana.page.getByTestId('settings-summary')).toContainText('A ojo');
+  await host.page.getByRole('radio', { name: /A ojo \(barrita\)/ }).click();
+  await expect(host.page.getByTestId('slider-help')).toBeVisible();
+  await expect(ana.page.getByTestId('settings-summary')).toContainText('👁️ A ojo');
   await setSettings(host, code, { rounds: 3 });
-  await host.page.getByRole('button', { name: /^Empezar · A ojo/ }).click();
+  await host.page.getByRole('button', { name: /^Empezar · Adivina el número/ }).click();
   await waitPhase(all, 'counting');
   const q = await ana.page.getByTestId('question').textContent();
   expect(q).not.toMatch(/^¿En qué año/);

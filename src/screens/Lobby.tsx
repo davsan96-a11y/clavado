@@ -130,6 +130,7 @@ function SettingsSummary({ state }: PhaseProps) {
         {s.game === 'blind' && s.clock !== 'hidden' && (
           <span className="chip">{s.clock === 'fade' ? 'Cronómetro que se oculta' : 'Cronómetro visible'}</span>
         )}
+        {s.game === 'guess' && s.input === 'slider' && <span className="chip">👁️ A ojo</span>}
         {s.game === 'guess' && (
           <span className="chip" data-testid="cats-summary">{s.source === 'years' ? catsLabel(s.cats) : 'Preguntas del anfitrión'}</span>
         )}
@@ -429,6 +430,23 @@ function QuestionsEditor({
   return (
     <div className="card">
       <span className="label">Preguntas</span>
+      <Row label="Cómo se responde">
+        <Seg
+          label="Cómo se responde"
+          value={s.input ?? 'type'}
+          options={[
+            ['type', '⌨️ Escribiendo'],
+            ['slider', '👁️ A ojo (barrita)'],
+          ]}
+          onChange={(v) => update({ input: v as Settings['input'] })}
+        />
+      </Row>
+      {s.input === 'slider' && (
+        <p className="muted small" data-testid="slider-help">
+          A ojo: solo preguntas de cifras y cantidades (sin años). Arrastra hacia arriba para ir a miles, millones…
+          y hacia abajo para números pequeños.
+        </p>
+      )}
       <Row label="De dónde salen">
         <Seg
           label="De dónde salen las preguntas"
