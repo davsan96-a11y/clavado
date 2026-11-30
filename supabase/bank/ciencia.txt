@@ -1,0 +1,101 @@
+¿En qué año se presentó el primer iPhone?|2007
+¿En qué año se fundó Google?|1998
+¿En qué año nació Facebook?|2004
+¿En qué año nació YouTube?|2005
+¿En qué año se fundó Apple?|1976
+¿En qué año se fundó Microsoft?|1975
+¿En qué año se fundó Amazon?|1994
+¿En qué año nació Twitter?|2006
+¿En qué año nació Instagram?|2010
+¿En qué año nació WhatsApp?|2009
+¿En qué año salió ChatGPT?|2022
+¿En qué año salió Windows 95?|1995
+¿En qué año inventó Tim Berners-Lee la web (www)?|1989
+¿En qué año salió el primer iPad?|2010
+¿En qué año salió la primera PlayStation?|1994
+¿En qué año salió la Game Boy?|1989
+¿En qué año salió el juego Tetris?|1984
+¿En qué año salió Super Mario Bros?|1985
+¿En qué año salió Pokémon Rojo y Verde en Japón?|1996
+¿En qué año salió Minecraft (versión completa)?|2011
+¿En qué año salió Fortnite?|2017
+¿En qué año salió Pokémon GO?|2016
+¿En qué año volaron por primera vez los hermanos Wright?|1903
+¿En qué año patentó Graham Bell el teléfono?|1876
+¿En qué año inventó Edison la bombilla práctica?|1879
+¿En qué año se descubrió la penicilina?|1928
+¿En qué año publicó Darwin El origen de las especies?|1859
+¿En qué año publicó Einstein la teoría de la relatividad especial?|1905
+¿En qué año publicó Newton sus Principia (ley de la gravedad)?|1687
+¿En qué año inventó Gutenberg la imprenta de tipos móviles (aprox.)?|1450
+¿En qué año se descubrió la estructura del ADN?|1953
+¿En qué año nació la oveja Dolly, el primer mamífero clonado?|1996
+¿En qué año se completó el Proyecto Genoma Humano?|2003
+¿En qué año descubrió Marie Curie el radio?|1898
+¿En qué año recibió Marie Curie su primer Nobel?|1903
+¿En qué año inventó Marconi la radio (primera transmisión importante)?|1895
+¿En qué año descubrió Röntgen los rayos X?|1895
+¿En qué año se hizo el primer trasplante de corazón?|1967
+¿En qué año nació el primer bebé probeta?|1978
+¿En qué año se descubrió Plutón?|1930
+¿En qué año dejó Plutón de ser planeta?|2006
+¿En qué año descubrió Galileo las lunas de Júpiter?|1610
+¿En qué año aterrizó el rover Curiosity en Marte?|2012
+¿En qué año se lanzó el telescopio espacial Hubble?|1990
+¿En qué año se lanzó el telescopio James Webb?|2021
+¿En qué año pasó por última vez el cometa Halley?|1986
+¿En qué año volverá a pasar el cometa Halley?|2061
+¿En qué año inventó Volta la pila eléctrica?|1800
+¿En qué año inventó Watt su máquina de vapor mejorada (patente)?|1769
+¿En qué año circuló el primer tren de pasajeros (Stockton-Darlington)?|1825
+¿En qué año patentó Karl Benz el primer automóvil?|1886
+¿En qué año salió el Ford T?|1908
+¿En qué año se hizo la primera llamada desde un teléfono móvil?|1973
+¿En qué año se envió el primer SMS?|1992
+¿En qué año se envió el primer correo electrónico?|1971
+¿En qué año se inventó el código QR?|1994
+¿En qué año se inventó la vacuna de la viruela (Jenner)?|1796
+¿En qué año desarrolló Salk la vacuna de la polio?|1955
+¿En qué año inventó Isaac Peral el submarino?|1888
+¿En qué año inventó Juan de la Cierva el autogiro?|1923
+¿En qué año inventó Manuel Jalón la fregona?|1956
+¿En qué año inventó Enric Bernat el Chupa Chups?|1958
+¿A cuántos grados hierve el agua al nivel del mar?|100|°C
+¿A cuántos grados se congela el agua?|0|°C
+¿Cuál es la temperatura normal del cuerpo humano?|37|°C
+¿A cuántos kilómetros por segundo viaja la luz, aproximadamente?|300000|km/s
+¿Cuántos minutos tarda la luz del Sol en llegar a la Tierra, aproximadamente?|8|minutos
+¿A cuántos kilómetros está la Luna de la Tierra, aproximadamente?|384000|km
+¿A cuántos millones de kilómetros está el Sol de la Tierra, aproximadamente?|150|millones de km
+¿Cuántos planetas tiene el sistema solar?|8|planetas
+¿Cuántas lunas tiene Marte?|2|lunas
+¿Cuántos días tarda la Luna en dar una vuelta a la Tierra, aproximadamente?|27|días
+¿Cuántos días dura un año en Marte, aproximadamente?|687|días
+¿Cuántos elementos tiene la tabla periódica actual?|118|elementos
+¿Cuál es el número atómico del oro?|79
+¿Cuál es el número atómico del carbono?|6
+¿Cuál es el número atómico del oxígeno?|8
+¿Cuál es el número atómico del hidrógeno?|1
+¿Cuántos átomos de hidrógeno tiene una molécula de agua?|2|átomos
+¿A cuántos grados bajo cero está el cero absoluto (en °C, redondeando)?|-273|°C
+¿Cuántos kilómetros mide el diámetro de la Tierra, aproximadamente?|12742|km
+¿Cuántos kilómetros mide el ecuador terrestre, aproximadamente?|40075|km
+¿Cuántas horas tarda la Tierra en girar sobre sí misma (redondeando)?|24|horas
+¿Qué porcentaje de la Tierra está cubierto de agua, aproximadamente?|71|%
+¿Qué porcentaje del aire es oxígeno, aproximadamente?|21|%
+¿Qué porcentaje del aire es nitrógeno, aproximadamente?|78|%
+¿Cuántos miles de millones de años tiene la Tierra, aproximadamente?|4,5|mil millones de años
+¿Cuántos miles de millones de años tiene el universo, aproximadamente?|13,8|mil millones de años
+¿Cuántas veces cabe la Tierra dentro del Sol, aproximadamente (en millones)?|1,3|millones
+¿Cuál es la velocidad del sonido en el aire, aproximadamente?|343|m/s
+¿Cuántos bits tiene un byte?|8|bits
+¿Cuántos megabytes tiene un gigabyte (en informática clásica)?|1024|MB
+¿Cuánto vale el número pi con dos decimales?|3,14
+¿Cuánto vale la gravedad en la Tierra, aproximadamente?|9,8|m/s²
+¿Cuántos kilos pesaría en la Luna una persona de 60 kg en la Tierra (en la báscula)?|10|kg
+¿A cuántos kilómetros de altura orbita la Estación Espacial Internacional, aproximadamente?|400|km
+¿Cuántos minutos tarda la Estación Espacial en dar una vuelta a la Tierra, aproximadamente?|90|minutos
+¿Cuántos astronautas han pisado la Luna?|12|astronautas
+¿Cuántos días duró el viaje del Apolo 11 (de despegue a amerizaje)?|8|días
+¿Cuántos premios Nobel ganó Marie Curie?|2|premios
+¿Cuántos años vivió Albert Einstein?|76|años

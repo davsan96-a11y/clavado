@@ -1,0 +1,101 @@
+¿En qué año ganó España el Mundial de fútbol?|2010
+¿En qué año ganó España su primera Eurocopa?|1964
+¿En qué año ganó España la Eurocopa en Viena (con Luis Aragonés)?|2008
+¿En qué año ganó España la Eurocopa de Kiev (4-0 a Italia)?|2012
+¿En qué año ganó España la Eurocopa de Alemania?|2024
+¿En qué año ganó la selección femenina española el Mundial?|2023
+¿En qué año se jugó el primer Mundial de fútbol?|1930
+¿En qué año se celebró el Mundial de fútbol en España (Naranjito)?|1982
+¿En qué año se celebraron los Juegos Olímpicos de Barcelona?|1992
+¿En qué año se celebraron los primeros Juegos Olímpicos modernos (Atenas)?|1896
+¿En qué año se celebraron los Juegos Olímpicos de Londres con Usain Bolt y Phelps (los segundos de Bolt)?|2012
+¿En qué año batió Usain Bolt el récord de 100 metros (9,58)?|2009
+¿En qué año ganó Maradona el Mundial con Argentina?|1986
+¿En qué año ganó Messi el Mundial con Argentina?|2022
+¿En qué año ganó Pelé su primer Mundial?|1958
+¿En qué año ganó Rafa Nadal su primer Roland Garros?|2005
+¿En qué año ganó Rafa Nadal su último Roland Garros?|2022
+¿En qué año se retiró Rafa Nadal?|2024
+¿En qué año ganó Carlos Alcaraz su primer Wimbledon?|2023
+¿En qué año ganó Fernando Alonso su primer Mundial de Fórmula 1?|2005
+¿En qué año ganó Fernando Alonso su segundo Mundial de Fórmula 1?|2006
+¿En qué año ganó Miguel Induráin su primer Tour de Francia?|1991
+¿En qué año ganó Pau Gasol su primer anillo de la NBA?|2009
+¿En qué año ganó España el Mundial de baloncesto en Japón?|2006
+¿En qué año ganó Severiano Ballesteros su primer Open Británico?|1979
+¿En qué año ganó Arantxa Sánchez Vicario su primer Roland Garros?|1989
+¿En qué año ganó Marc Márquez su primer Mundial de MotoGP?|2013
+¿En qué año ganó el Real Madrid la Copa de Europa por primera vez?|1956
+¿En qué año ganó el Barça su primera Copa de Europa (Wembley)?|1992
+¿En qué año ganó el Real Madrid «la Décima»?|2014
+¿En qué año se fundó el Real Madrid?|1902
+¿En qué año se fundó el FC Barcelona?|1899
+¿En qué año se fundó el Atlético de Madrid?|1903
+¿En qué año se fundó el Athletic Club de Bilbao?|1898
+¿En qué año empezó la Liga española de fútbol?|1929
+¿En qué año llegó Cristiano Ronaldo al Real Madrid?|2009
+¿En qué año dejó Messi el Barça?|2021
+¿En qué año ganó Michael Jordan su primer anillo de la NBA?|1991
+¿En qué año se retiró Michael Jordan por última vez?|2003
+¿En qué año fue la primera carrera del Mundial de Fórmula 1?|1950
+¿En qué año se corrió el primer Tour de Francia?|1903
+¿En qué año se jugó el primer Wimbledon?|1877
+¿En qué año subieron por primera vez el Everest (Hillary y Tenzing)?|1953
+¿En qué año logró Nadia Comaneci el primer 10 en gimnasia?|1976
+¿En qué año ganó Mireia Belmonte el oro olímpico en Río?|2016
+¿En qué año ganó Carolina Marín el oro olímpico de bádminton?|2016
+¿Cuántos jugadores tiene un equipo de fútbol en el campo?|11|jugadores
+¿Cuántos jugadores tiene un equipo de baloncesto en la pista?|5|jugadores
+¿Cuántos jugadores tiene un equipo de balonmano en la pista (con portero)?|7|jugadores
+¿Cuántos jugadores tiene un equipo de rugby a quince en el campo?|15|jugadores
+¿Cuántos jugadores tiene un equipo de voleibol en la pista?|6|jugadores
+¿Cuántos jugadores tiene un equipo de waterpolo en el agua (con portero)?|7|jugadores
+¿Cuántos minutos dura un partido de fútbol (sin descuento)?|90|minutos
+¿Cuántos minutos dura un partido de la NBA (tiempo de juego)?|48|minutos
+¿Cuántos minutos dura un partido de baloncesto FIBA (tiempo de juego)?|40|minutos
+¿Cuántos metros mide una maratón?|42195|metros
+¿Cuántos metros mide una piscina olímpica?|50|metros
+¿Cuántos metros mide de largo un campo de fútbol del Mundial, aproximadamente?|105|metros
+¿A cuántos centímetros del suelo está una canasta de baloncesto?|305|cm
+¿Cuántos metros mide una pista de atletismo (una vuelta)?|400|metros
+¿Cuántos puntos vale un triple en baloncesto?|3|puntos
+¿Cuántos puntos vale un ensayo en rugby?|5|puntos
+¿Cuántos hoyos tiene un campo de golf normal?|18|hoyos
+¿Cuántos aros tiene la bandera olímpica?|5|aros
+¿Cuántas casillas tiene un tablero de ajedrez?|64|casillas
+¿Cuántas piezas tiene cada jugador al empezar una partida de ajedrez?|16|piezas
+¿Cuántos bolos hay en una partida de bolos (bowling)?|10|bolos
+¿Cuál es la puntuación máxima en una partida de bolos (bowling)?|300|puntos
+¿Cuál es la puntuación máxima con 3 dardos en una diana?|180|puntos
+¿Cuántos kilómetros tiene, aproximadamente, el Tour de Francia?|3400|km
+¿Cuántas etapas tiene el Tour de Francia?|21|etapas
+¿Cuántos Roland Garros ganó Rafa Nadal?|14|títulos
+¿Cuántos Grand Slam ganó Rafa Nadal?|22|títulos
+¿Cuántos Grand Slam ha ganado Novak Djokovic (hasta 2025)?|24|títulos
+¿Cuántos Tours de Francia ganó Miguel Induráin?|5|Tours
+¿Cuántos Mundiales de Fórmula 1 ganó Michael Schumacher?|7|Mundiales
+¿Cuántos Mundiales de Fórmula 1 ha ganado Lewis Hamilton?|7|Mundiales
+¿Cuántos Balones de Oro ha ganado Messi?|8|Balones de Oro
+¿Cuántos Balones de Oro ha ganado Cristiano Ronaldo?|5|Balones de Oro
+¿Cuántas Copas de Europa (Champions) tiene el Real Madrid (hasta 2025)?|15|Copas
+¿Cuántas Champions tiene el FC Barcelona (hasta 2025)?|5|Copas
+¿Cuántos Mundiales de fútbol ha ganado Brasil?|5|Mundiales
+¿Cuántas medallas olímpicas ganó Michael Phelps?|28|medallas
+¿Cuántas medallas de oro olímpicas ganó Michael Phelps?|23|oros
+¿Cuántas medallas de oro ganó España en Barcelona 92?|13|oros
+¿Cuántos goles marcó Messi en 2012, su récord en un año natural?|91|goles
+¿Cuántos segundos es el récord del mundo de los 100 metros (Bolt)?|9,58|segundos
+¿Cuántos metros es el récord del mundo de salto de longitud (Mike Powell), aproximadamente?|8,95|metros
+¿Cuántos metros es el récord del mundo de salto de altura masculino (Sotomayor)?|2,45|metros
+¿Cuántos metros es el récord del mundo de salto con pértiga de Duplantis (2025), aproximadamente?|6,3|metros
+¿Cuántos minutos es el récord del mundo de maratón masculino, aproximadamente?|121|minutos
+¿Cuántos kilómetros por hora alcanza un saque de tenis récord, aproximadamente?|263|km/h
+¿Cuántos países participan en el Mundial de fútbol de 2026?|48|selecciones
+¿Cuántos equipos juegan la Liga española (Primera)?|20|equipos
+¿Cuántos partidos juega cada equipo en una Liga española?|38|partidos
+¿Cuántas personas caben en el Santiago Bernabéu, aproximadamente (en miles)?|83|mil
+¿Cuántas personas caben en el Camp Nou reformado, aproximadamente (en miles)?|105|mil
+¿Cuántos gramos pesa una pelota de tenis, aproximadamente?|57|gramos
+¿Cuántos gramos pesa un balón de fútbol reglamentario, aproximadamente?|430|gramos
+¿Cada cuántos años se celebran los Juegos Olímpicos de verano?|4|años
+¿Cuántos sets hay que ganar para ganar un partido masculino de Grand Slam?|3|sets

@@ -1,0 +1,102 @@
+¿En qué año se aprobó la Constitución española actual?|1978
+¿En qué año murió Franco?|1975
+¿En qué año fue el intento de golpe de Estado del 23-F?|1981
+¿En qué año fue proclamado rey Juan Carlos I?|1975
+¿En qué año fue proclamado rey Felipe VI?|2014
+¿En qué año se casaron Felipe y Letizia?|2004
+¿En qué año nació la princesa Leonor?|2005
+¿En qué año nació el rey Felipe VI?|1968
+¿En qué año entró España en la Comunidad Económica Europea?|1986
+¿En qué año empezamos a pagar con billetes y monedas de euro?|2002
+¿En qué año fue la Expo de Sevilla?|1992
+¿En qué año se inauguró el AVE Madrid-Sevilla?|1992
+¿En qué año llegó el AVE a Barcelona desde Madrid?|2008
+¿En qué año ganó Felipe González sus primeras elecciones?|1982
+¿En qué año fueron las primeras elecciones democráticas tras la dictadura?|1977
+¿En qué año se proclamó la Segunda República?|1931
+¿En qué año empezó la Guerra Civil española?|1936
+¿En qué año terminó la Guerra Civil española?|1939
+¿En qué año terminó la Reconquista con la toma de Granada?|1492
+¿En qué año se casaron los Reyes Católicos?|1469
+¿En qué año murió Isabel la Católica?|1504
+¿En qué año fue el levantamiento del Dos de Mayo en Madrid?|1808
+¿En qué año se aprobó la Constitución de Cádiz, «la Pepa»?|1812
+¿En qué año murió Cervantes?|1616
+¿En qué año se publicó la primera parte del Quijote?|1605
+¿En qué año pintó Picasso el Guernica?|1937
+¿En qué año pintó Velázquez Las Meninas?|1656
+¿En qué año nació Picasso?|1881
+¿En qué año murió Picasso?|1973
+¿En qué año murió Dalí?|1989
+¿En qué año murió Gaudí?|1926
+¿En qué año empezaron las obras de la Sagrada Familia?|1882
+¿En qué año se inauguró el Museo del Prado?|1819
+¿En qué año se inauguró el Museo Guggenheim de Bilbao?|1997
+¿En qué año se inauguró el metro de Madrid?|1919
+¿En qué año se inauguró el metro de Barcelona?|1924
+¿En qué año se inauguró la Gran Vía de Madrid (inicio de obras)?|1910
+¿En qué año recibió Juan Ramón Jiménez el Nobel de Literatura?|1956
+¿En qué año recibió Camilo José Cela el Nobel de Literatura?|1989
+¿En qué año recibió Vicente Aleixandre el Nobel de Literatura?|1977
+¿En qué año recibió Santiago Ramón y Cajal el Nobel de Medicina?|1906
+¿En qué año recibió Severo Ochoa el Nobel de Medicina?|1959
+¿En qué año fue asesinado Federico García Lorca?|1936
+¿En qué año se fundó la Real Academia Española?|1713
+¿En qué año se publicó la primera gramática del castellano de Nebrija?|1492
+¿En qué año se fundó la Universidad de Salamanca?|1218
+¿En qué año se emitió el primer telediario de TVE?|1957
+¿En qué año empezó a emitir TVE?|1956
+¿En qué año nacieron las televisiones privadas (Antena 3, Telecinco)?|1990
+¿En qué año dejó de ser obligatorio el servicio militar (la mili)?|2001
+¿En qué año se aprobó el matrimonio igualitario en España?|2005
+¿En qué año se aprobó el divorcio en España?|1981
+¿En qué año se prohibió fumar en bares y restaurantes en España?|2011
+¿En qué año se puso el carné por puntos en España?|2006
+¿En qué año fue el gran apagón de toda España?|2025
+¿En qué año fue la gran DANA de Valencia?|2024
+¿En qué año fue la gran nevada de Filomena en Madrid?|2021
+¿En qué año se hundió el Prestige frente a Galicia?|2002
+¿En qué año se fundó El Corte Inglés (como tal)?|1940
+¿En qué año abrió la primera tienda de Zara?|1975
+¿En qué año se fundó Mercadona?|1977
+¿En qué año se fundó la ONCE?|1938
+¿En qué año se fundó Seat?|1950
+¿En qué año salió el Seat 600?|1957
+¿Cuántos Seat 600 se fabricaron, aproximadamente (en miles)?|800|mil
+¿Cuántas provincias tiene Andalucía?|8|provincias
+¿Cuántas provincias tiene Castilla y León?|9|provincias
+¿Cuántas provincias tiene Cataluña?|4|provincias
+¿Cuántas provincias tiene Galicia?|4|provincias
+¿Cuántas ciudades autónomas tiene España?|2|ciudades
+¿Cuántos idiomas cooficiales tiene España además del castellano (catalán/valenciano, gallego, euskera)?|3|idiomas
+¿Cuántos artículos tiene la Constitución española?|169|artículos
+¿Cuántos diputados tiene el Congreso?|350|diputados
+¿Cuántos años dura una legislatura en España como máximo?|4|años
+¿Cuántos reyes ha tenido España desde 1975 (incluido el actual)?|2|reyes
+¿Cuántas Copas de Europa de baloncesto tiene el Real Madrid (hasta 2025)?|11|Copas
+¿Cuántos sitios Patrimonio de la Humanidad tiene España, aproximadamente?|50|sitios
+¿Cuántas estrellas Michelin máximas puede tener un restaurante?|3|estrellas
+¿Cuántos kilómetros mide la línea de AVE Madrid-Sevilla, aproximadamente?|470|km
+¿Cuántos kilómetros de alta velocidad tiene España, aproximadamente?|4000|km
+¿Cuántos aeropuertos tiene Aena en España, aproximadamente?|46|aeropuertos
+¿Cuántos pasajeros pasaron por el aeropuerto de Madrid-Barajas en 2024, aproximadamente (en millones)?|66|millones
+¿Cuántos euros es el salario mínimo en España en 2025 (en 14 pagas), aproximadamente?|1184|euros
+¿Cuántas uvas se comen en Nochevieja en España?|12|uvas
+¿Cuántas personas caben en la plaza de toros de Las Ventas, aproximadamente (en miles)?|23|mil
+¿Cuántos días dura la Feria de Abril de Sevilla, aproximadamente?|7|días
+¿Cuántos días duran los Sanfermines?|9|días
+¿En qué día de julio empiezan los Sanfermines?|6|de julio
+¿Cuántos kilos de tomate se lanzan en la Tomatina de Buñol, aproximadamente (en miles)?|120|mil kg
+¿Cuántos metros mide el Acueducto de Segovia de alto en su punto máximo, aproximadamente?|29|metros
+¿Cuántos años tardó en construirse El Escorial, aproximadamente?|21|años
+¿En qué año empezó a construirse la Alhambra nazarí, aproximadamente?|1238
+¿Cuántas fallas se plantan en Valencia, aproximadamente (grandes e infantiles)?|750|fallas
+¿Cuántos kilómetros tiene el Camino de Santiago francés (desde Saint-Jean-Pied-de-Port), aproximadamente?|780|km
+¿En qué año se inauguró el Estadio Santiago Bernabéu original?|1947
+¿En qué año se creó la Guardia Civil?|1844
+¿En qué año se fundó el Banco de España (como Banco de San Carlos)?|1782
+¿Cuántas pesetas valía un euro (sin decimales)?|166|pesetas
+¿En qué año ganó España su primer Óscar a película extranjera con Volver a empezar de Garci?|1983
+¿En qué año se celebró la Exposición Universal de Barcelona con la Fuente Mágica de Montjuïc?|1929
+¿En qué año se celebró la Exposición Internacional de Zaragoza?|2008
+¿En qué año se inauguró la Ciudad de las Artes y las Ciencias de Valencia (el Hemisfèric)?|1998

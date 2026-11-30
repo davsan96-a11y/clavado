@@ -1,0 +1,101 @@
+¿En qué año se estrenó la primera película de La guerra de las galaxias?|1977
+¿En qué año se estrenó la película Titanic?|1997
+¿En qué año se estrenó Toy Story?|1995
+¿En qué año se estrenó la primera película de Harry Potter?|2001
+¿En qué año se estrenó Jurassic Park?|1993
+¿En qué año se estrenó El Rey León (dibujos animados)?|1994
+¿En qué año se estrenó Blancanieves y los siete enanitos de Disney?|1937
+¿En qué año se estrenó E.T., el extraterrestre?|1982
+¿En qué año se estrenó Regreso al futuro?|1985
+¿En qué año se estrenó Tiburón de Spielberg?|1975
+¿En qué año se estrenó El Padrino?|1972
+¿En qué año se estrenó Lo que el viento se llevó?|1939
+¿En qué año se estrenó El mago de Oz con Judy Garland?|1939
+¿En qué año se estrenó Casablanca?|1942
+¿En qué año se estrenó Matrix?|1999
+¿En qué año se estrenó El señor de los anillos: La comunidad del anillo?|2001
+¿En qué año se estrenó Avatar de James Cameron?|2009
+¿En qué año se estrenó Frozen de Disney?|2013
+¿En qué año se estrenó Shrek?|2001
+¿En qué año se estrenó Buscando a Nemo?|2003
+¿En qué año se estrenó Los Increíbles?|2004
+¿En qué año se estrenó Up de Pixar?|2009
+¿En qué año se estrenó Del revés (Inside Out)?|2015
+¿En qué año se estrenó Coco de Pixar?|2017
+¿En qué año se estrenó La Sirenita de Disney (dibujos)?|1989
+¿En qué año se estrenó La Bella y la Bestia de Disney (dibujos)?|1991
+¿En qué año se estrenó Aladdín de Disney (dibujos)?|1992
+¿En qué año se estrenó Mary Poppins con Julie Andrews?|1964
+¿En qué año se estrenó Sonrisas y lágrimas?|1965
+¿En qué año se estrenó Grease?|1978
+¿En qué año se estrenó Dirty Dancing?|1987
+¿En qué año se estrenó Pretty Woman?|1990
+¿En qué año se estrenó Forrest Gump?|1994
+¿En qué año se estrenó Pulp Fiction?|1994
+¿En qué año se estrenó Gladiator?|2000
+¿En qué año se estrenó Piratas del Caribe: La maldición de la Perla Negra?|2003
+¿En qué año se estrenó la primera película de Los Vengadores (The Avengers)?|2012
+¿En qué año se estrenó Vengadores: Endgame?|2019
+¿En qué año se estrenó la primera película de Spider-Man con Tobey Maguire?|2002
+¿En qué año se estrenó Psicosis de Hitchcock?|1960
+¿En qué año se estrenó El exorcista?|1973
+¿En qué año se estrenó Indiana Jones: En busca del arca perdida?|1981
+¿En qué año se estrenó Terminator 2?|1991
+¿En qué año se estrenó Los Cazafantasmas?|1984
+¿En qué año se estrenó Barbie de Greta Gerwig?|2023
+¿En qué año se estrenó Oppenheimer?|2023
+¿En qué año se estrenó Torrente, el brazo tonto de la ley?|1998
+¿En qué año se estrenó Ocho apellidos vascos?|2014
+¿En qué año ganó Almodóvar el Óscar a mejor película extranjera con Todo sobre mi madre?|2000
+¿En qué año ganó Javier Bardem el Óscar por No es país para viejos?|2008
+¿En qué año ganó Penélope Cruz el Óscar por Vicky Cristina Barcelona?|2009
+¿En qué año se estrenó El laberinto del fauno?|2006
+¿En qué año se estrenó Los otros de Amenábar?|2001
+¿En qué año se estrenó Mar adentro?|2004
+¿En qué año se estrenó la serie Friends?|1994
+¿En qué año se estrenó la serie Los Simpson (como serie propia)?|1989
+¿En qué año se estrenó Juego de tronos?|2011
+¿En qué año se estrenó Stranger Things?|2016
+¿En qué año se estrenó Breaking Bad?|2008
+¿En qué año se estrenó La casa de papel?|2017
+¿En qué año se estrenó El juego del calamar?|2021
+¿En qué año se estrenó Verano azul?|1981
+¿En qué año se estrenó Cuéntame cómo pasó?|2001
+¿En qué año se estrenó Aquí no hay quien viva?|2003
+¿En qué año se estrenó Médico de familia?|1995
+¿En qué año se estrenó Los Serrano?|2003
+¿En qué año empezó Operación Triunfo (primera edición)?|2001
+¿En qué año empezó Gran Hermano en España?|2000
+¿En qué año empezó Pasapalabra en España (Antena 3)?|2007
+¿En qué año empezó El Hormiguero?|2006
+¿En qué año empezó Netflix a funcionar en España?|2015
+¿En qué año se celebró la primera ceremonia de los Óscar?|1929
+¿En qué año se celebraron los primeros premios Goya?|1987
+¿En qué año proyectaron los hermanos Lumière su primera película en público?|1895
+¿En qué año se estrenó El cantor de jazz, la primera película sonora famosa?|1927
+¿En qué año se estrenó Tiempos modernos de Charles Chaplin?|1936
+¿En qué año murió Marilyn Monroe?|1962
+¿En qué año apareció Mickey Mouse en Steamboat Willie?|1928
+¿En qué año se abrió Disneyland en California?|1955
+¿En qué año abrió Disneyland París?|1992
+¿Cuántos Óscar ganó Titanic?|11|Óscar
+¿Cuántos Óscar ganó El señor de los anillos: El retorno del rey?|11|Óscar
+¿Cuántos enanitos acompañan a Blancanieves?|7|enanitos
+¿Cuántos dálmatas hay en el título de la película de Disney?|101|dálmatas
+¿Cuántas películas de Harry Potter hay (sin contar Animales fantásticos)?|8|películas
+¿Cuántos episodios tiene la saga principal de Star Wars (las «Episodio»)?|9|películas
+¿Cuántas temporadas tiene Friends?|10|temporadas
+¿Cuántas temporadas tiene Juego de tronos?|8|temporadas
+¿Cuántos minutos dura Titanic, aproximadamente?|195|minutos
+¿Cuántos minutos dura Toy Story, aproximadamente?|81|minutos
+¿Cuántos Óscar ganó Walt Disney en competición (es el récord)?|22|Óscar
+¿Cuántas películas de James Bond oficiales ha protagonizado Daniel Craig?|5|películas
+¿A cuántas millas por hora tiene que ir el DeLorean de Regreso al futuro para viajar en el tiempo?|88|mph
+¿Cuántos gigavatios necesita el condensador de fluzo en Regreso al futuro?|1,21|gigavatios
+¿En qué año viajan Marty y Doc al futuro en Regreso al futuro II?|2015
+¿En qué año viaja Marty al pasado en la primera Regreso al futuro?|1955
+¿Cuántos hijos tienen Homer y Marge Simpson?|3|hijos
+¿Cuántos dedos tiene en cada mano un personaje de Los Simpson?|4|dedos
+¿En qué año se estrenó Ratatouille?|2007
+¿En qué año se estrenó Wall·E?|2008
+¿En qué año se estrenó Encanto de Disney?|2021

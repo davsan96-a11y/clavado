@@ -1,0 +1,104 @@
+¿Cuántos metros mide el Everest, aproximadamente?|8849|metros
+¿Cuántos metros mide el Teide?|3715|metros
+¿Cuántos metros mide el Mulhacén?|3479|metros
+¿Cuántos metros mide el Aneto?|3404|metros
+¿Cuántos metros mide el Mont Blanc, aproximadamente?|4806|metros
+¿Cuántos metros mide el Kilimanjaro, aproximadamente?|5895|metros
+¿Cuántos metros mide el Aconcagua, aproximadamente?|6961|metros
+¿Cuántos kilómetros mide el río Amazonas, aproximadamente?|6400|km
+¿Cuántos kilómetros mide el río Nilo, aproximadamente?|6650|km
+¿Cuántos kilómetros mide el río Tajo, aproximadamente?|1007|km
+¿Cuántos kilómetros mide el río Ebro, aproximadamente?|930|km
+¿Cuántos kilómetros mide el río Danubio, aproximadamente?|2850|km
+¿Cuántos metros de profundidad tiene la fosa de las Marianas, aproximadamente?|10994|metros
+¿Cuántos metros mide la Torre Eiffel (con antenas), aproximadamente?|330|metros
+¿Cuántos metros mide el Burj Khalifa, aproximadamente?|828|metros
+¿Cuántos metros mide la Estatua de la Libertad con el pedestal, aproximadamente?|93|metros
+¿Cuántos metros mide la Sagrada Familia con la torre de Jesús terminada?|172|metros
+¿Cuántos metros mide la Gran Pirámide de Guiza hoy, aproximadamente?|139|metros
+¿Cuántos kilómetros mide la Gran Muralla china (con todos sus tramos), aproximadamente?|21000|km
+¿Cuántos países hay en el mundo reconocidos por la ONU (miembros)?|193|países
+¿Cuántos países tiene la Unión Europea (en 2025)?|27|países
+¿Cuántos continentes se cuentan normalmente en España?|5|continentes
+¿Cuántos océanos hay en la Tierra (según la clasificación actual)?|5|océanos
+¿Cuántos países hay en África, aproximadamente?|54|países
+¿Cuántos países hay en América del Sur?|12|países
+¿Cuántos estados tiene Estados Unidos?|50|estados
+¿Cuántas estrellas tiene la bandera de Estados Unidos?|50|estrellas
+¿Cuántas estrellas tiene la bandera de la Unión Europea?|12|estrellas
+¿Cuántos husos horarios tiene Rusia?|11|husos
+¿Cuántos miles de millones de personas viven en la Tierra (2025), aproximadamente?|8,2|mil millones
+¿Cuántos millones de habitantes tiene España, aproximadamente (2025)?|49|millones
+¿Cuántos millones de habitantes tiene China, aproximadamente?|1410|millones
+¿Cuántos millones de habitantes tiene la India, aproximadamente?|1450|millones
+¿Cuántos millones de habitantes tiene Estados Unidos, aproximadamente?|340|millones
+¿Cuántos millones de habitantes tiene México, aproximadamente?|130|millones
+¿Cuántos millones de habitantes tiene Argentina, aproximadamente?|46|millones
+¿Cuántos millones de habitantes tiene Francia, aproximadamente?|68|millones
+¿Cuántos millones de habitantes tiene Alemania, aproximadamente?|84|millones
+¿Cuántos millones de habitantes tiene Portugal, aproximadamente?|10|millones
+¿Cuántos millones de habitantes tiene Japón, aproximadamente?|124|millones
+¿Cuántos millones de habitantes tiene Brasil, aproximadamente?|212|millones
+¿Cuántos millones de habitantes tiene Tokio con su área metropolitana, aproximadamente?|37|millones
+¿Cuántos habitantes tiene el Vaticano, aproximadamente?|800|habitantes
+¿Cuántos millones de kilómetros cuadrados tiene Rusia, aproximadamente?|17|millones de km²
+¿Cuántos kilómetros cuadrados tiene España, aproximadamente?|506000|km²
+¿Cuántos kilómetros cuadrados tiene Mónaco, aproximadamente?|2|km²
+¿Cuántos kilómetros cuadrados tiene Andorra, aproximadamente?|468|km²
+¿Cuántos millones de kilómetros cuadrados tiene el desierto del Sáhara, aproximadamente?|9|millones de km²
+¿Qué temperatura récord se ha medido en el Valle de la Muerte, aproximadamente?|57|°C
+¿Qué temperatura mínima récord se midió en la Antártida, aproximadamente?|-89|°C
+¿Cuántos kilómetros hay de Madrid a Barcelona por carretera, aproximadamente?|620|km
+¿Cuántos kilómetros hay de Madrid a Sevilla por carretera, aproximadamente?|530|km
+¿Cuántos kilómetros hay de Madrid a París en línea recta, aproximadamente?|1050|km
+¿Cuántos kilómetros hay de Madrid a Nueva York en línea recta, aproximadamente?|5770|km
+¿Cuántos kilómetros mide el estrecho de Gibraltar en su parte más estrecha, aproximadamente?|14|km
+¿Cuántos kilómetros mide el canal de Panamá, aproximadamente?|82|km
+¿Cuántos kilómetros mide el túnel del canal de la Mancha, aproximadamente?|50|km
+¿Cuántos kilómetros mide el Camino de Santiago francés desde Roncesvalles, aproximadamente?|760|km
+¿Cuántas islas tiene el archipiélago canario (las principales habitadas)?|8|islas
+¿Cuántas islas tiene Japón, aproximadamente (según el recuento oficial de 2023)?|14125|islas
+¿Cuántos países tienen frontera con España (sin contar Gibraltar)?|4|países
+¿Cuántos países tienen frontera con Alemania?|9|países
+¿Cuántos países tienen frontera con China?|14|países
+¿Cuántos idiomas oficiales tiene Suiza?|4|idiomas
+¿Cuántos idiomas oficiales tiene la Unión Europea?|24|idiomas
+¿Cuántos millones de personas hablan español como lengua materna, aproximadamente?|500|millones
+¿En cuántos países es el español idioma oficial (contando Puerto Rico)?|21|países
+¿Cuántos metros mide el salto Ángel, la cascada más alta del mundo, aproximadamente?|979|metros
+¿Cuántos metros de altura tienen las cataratas del Niágara (la de Herradura), aproximadamente?|51|metros
+¿Cuántos kilómetros mide la costa de España, aproximadamente?|8000|km
+¿Cuántos metros sobre el nivel del mar está Madrid, aproximadamente?|650|metros
+¿Cuántos metros sobre el nivel del mar está La Paz (Bolivia), aproximadamente?|3640|metros
+¿Cuántos metros bajo el nivel del mar está la orilla del mar Muerto, aproximadamente?|430|metros
+¿Cuántos grados tiene un círculo completo (la vuelta a la Tierra en longitudes)?|360|grados
+¿En qué grado de latitud está el ecuador?|0|grados
+¿En qué grado de latitud está el Polo Norte?|90|grados
+¿Cuántos millones de turistas recibió España en 2024, aproximadamente?|94|millones
+¿Cuántas provincias tiene España?|50|provincias
+¿Cuántas comunidades autónomas tiene España?|17|comunidades
+¿Cuántos municipios tiene España, aproximadamente?|8130|municipios
+¿Cuántos millones de habitantes tiene la ciudad de Madrid, aproximadamente?|3,4|millones
+¿Cuántos millones de habitantes tiene la ciudad de Barcelona, aproximadamente?|1,7|millones
+¿Cuántos millones de habitantes tiene Londres, aproximadamente?|9|millones
+¿Cuántos millones de habitantes tiene Nueva York (la ciudad), aproximadamente?|8,3|millones
+¿Cuántos países forman el Reino Unido?|4|países
+¿Cuántos kilómetros mide el diámetro de la Luna, aproximadamente?|3474|km
+¿En qué año entró en erupción el volcán de La Palma (Tajogaite)?|2021
+¿En qué año fue la erupción del Vesubio que sepultó Pompeya?|79
+¿En qué año fue el terremoto y tsunami de Fukushima (Japón)?|2011
+¿En qué año se independizó Portugal de España por última vez (fin de la unión)?|1640
+¿En qué año se independizó México?|1821
+¿En qué año se independizó Brasil?|1822
+¿En qué año pasó Hong Kong a China?|1997
+¿En qué año pasó Macao a China?|1999
+¿En qué año se independizó Sudán del Sur, el país más joven del mundo?|2011
+¿En qué año se cambió el nombre de Birmania a Myanmar?|1989
+¿En qué año pasó a llamarse Turquía oficialmente Türkiye en la ONU?|2022
+¿Cuántos kilómetros mide el puente del Golden Gate, aproximadamente?|2,7|km
+¿Cuántos metros de altura tiene el Big Ben (la torre), aproximadamente?|96|metros
+¿Cuántos metros mide el Coliseo de Roma de alto, aproximadamente?|48|metros
+¿Cuántos kilómetros cuadrados tiene el lago Titicaca, aproximadamente?|8300|km²
+¿Cuántos países atraviesa el río Danubio?|10|países
+¿Cuántos kilómetros mide Chile de norte a sur, aproximadamente?|4300|km
+¿Cuántos millones de habitantes tiene Italia, aproximadamente?|59|millones

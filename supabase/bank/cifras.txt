@@ -1,0 +1,103 @@
+¿Cuántos segundos tiene una hora?|3600|segundos
+¿Cuántos minutos tiene un día?|1440|minutos
+¿Cuántos segundos tiene un día?|86400|segundos
+¿Cuántas horas tiene una semana?|168|horas
+¿Cuántos días tiene un año bisiesto?|366|días
+¿Cuántas semanas tiene un año, aproximadamente?|52|semanas
+¿Cuántos días tiene febrero en un año normal?|28|días
+¿Cuántos años tiene un siglo?|100|años
+¿Cuántos años tiene un milenio?|1000|años
+¿Cuántos años son unas bodas de oro?|50|años
+¿Cuántos años son unas bodas de plata?|25|años
+¿Cuántos años son unas bodas de diamante?|60|años
+¿Cuántas cartas tiene una baraja española?|40|cartas
+¿Cuántas cartas tiene una baraja de póker (sin comodines)?|52|cartas
+¿Cuántas fichas tiene un dominó?|28|fichas
+¿Cuántos puntos suman las caras de un dado?|21|puntos
+¿Cuántas caras tiene un dado de rol de 20?|20|caras
+¿Cuántas casillas tiene el juego de la oca?|63|casillas
+¿Cuántas fichas tiene cada jugador en el parchís?|4|fichas
+¿Cuántas casillas tiene un tablero de parchís (el recorrido)?|68|casillas
+¿Cuántas piezas tiene un cubo de Rubik visibles (cuadraditos de colores)?|54|cuadraditos
+¿Cuántas letras tiene el abecedario español?|27|letras
+¿Cuántas vocales hay en español?|5|vocales
+¿Cuántas palabras tiene el diccionario de la RAE, aproximadamente (en miles)?|94|mil
+¿Cuántos versos tiene un soneto?|14|versos
+¿Cuántas sílabas tiene un haiku?|17|sílabas
+¿Cuántos lados tiene un hexágono?|6|lados
+¿Cuántos lados tiene un octógono (como una señal de stop)?|8|lados
+¿Cuántos grados suman los ángulos de un triángulo?|180|grados
+¿Cuántos grados tiene un ángulo recto?|90|grados
+¿Cuántos ceros tiene un millón?|6|ceros
+¿Cuántos ceros tiene un billón en español?|12|ceros
+¿Cuántos centímetros tiene un metro?|100|cm
+¿Cuántos metros tiene una milla, aproximadamente?|1609|metros
+¿Cuántos centímetros tiene una pulgada, aproximadamente?|2,54|cm
+¿Cuántos gramos tiene una libra, aproximadamente?|454|gramos
+¿Cuántos litros tiene un galón estadounidense, aproximadamente?|3,79|litros
+¿Cuántos mililitros tiene una lata de refresco normal?|330|ml
+¿Cuántos centilitros tiene una botella de vino normal?|75|cl
+¿Cuántos gramos pesa una moneda de 1 euro?|7,5|gramos
+¿Cuántas monedas distintas de euro hay?|8|monedas
+¿Cuántos billetes distintos de euro se fabrican hoy?|6|billetes
+¿Cuántos milímetros mide de largo un billete de 50 euros, aproximadamente?|140|mm
+¿Cuántos gramos pesa un folio A4 normal, aproximadamente?|5|gramos
+¿Cuántos milímetros mide de largo un folio A4?|297|mm
+¿Cuántos milímetros mide de ancho un folio A4?|210|mm
+¿Cuántas hojas tiene un paquete de folios normal?|500|hojas
+¿Cuántos caracteres podía tener un tuit original?|140|caracteres
+¿Cuántos caracteres tiene un SMS clásico?|160|caracteres
+¿Cuántos dígitos tiene un número de teléfono móvil en España?|9|dígitos
+¿Cuántos dígitos tiene un DNI español (sin la letra)?|8|dígitos
+¿Cuántos dígitos tiene un código postal español?|5|dígitos
+¿Cuántos caracteres tiene un IBAN español?|24|caracteres
+¿Cuántas teclas tiene un teclado de ordenador normal, aproximadamente?|105|teclas
+¿Cuántas cifras tiene el PIN de una tarjeta normal?|4|cifras
+¿Cuál es el número de emergencias en Europa?|112
+¿Cuántos kilómetros por hora es el límite en autopista en España?|120|km/h
+¿Cuántos kilómetros por hora es el límite en ciudad en calles de un carril por sentido?|30|km/h
+¿Cuántos puntos tiene el carné de conducir al empezar (conductores nuevos)?|8|puntos
+¿Cuántos puntos tiene como máximo el carné de conducir?|15|puntos
+¿A cuántos años se puede sacar el carné de coche en España?|18|años
+¿Cuántos años hay que tener para votar en España?|18|años
+¿Cuántos años dura la ESO?|4|años
+¿Cuántos años dura la Primaria?|6|años
+¿Cuántos días de vacaciones pagadas tiene un trabajador en España (naturales)?|30|días
+¿Cuántas horas semanales es la jornada máxima legal en España (2025)?|40|horas
+¿Cuántos litros de agua gasta una ducha de 5 minutos, aproximadamente?|50|litros
+¿Cuántos litros de agua caben en una bañera llena, aproximadamente?|200|litros
+¿Cuántos litros gasta una cisterna de váter al tirar, aproximadamente?|6|litros
+¿Cuántos kilos de basura genera una persona al día en España, aproximadamente?|1,3|kg
+¿Cuántas horas al día pasamos con el móvil de media, aproximadamente?|4|horas
+¿Cuántos huevos hay en una docena?|12|huevos
+¿Cuántos huevos tiene una tortilla de patatas para 4, aproximadamente?|6|huevos
+¿Cuántos minutos se tarda en cocer un huevo duro?|10|minutos
+¿Cuántos gramos de pasta por persona se recomiendan, aproximadamente?|80|gramos
+¿Cuántos granos de arroz hay en un kilo, aproximadamente (en miles)?|50|mil
+¿Cuántos gajos tiene una naranja normalmente?|10|gajos
+¿Cuántos granos tiene una mazorca de maíz, aproximadamente?|800|granos
+¿Cuántas calorías tiene una manzana, aproximadamente?|80|kcal
+¿Cuántas calorías tiene una lata de refresco de cola normal, aproximadamente?|140|kcal
+¿Cuántos cubitos de azúcar tiene una lata de cola normal, aproximadamente?|9|cubitos
+¿Cuántos mg de cafeína tiene un café expreso, aproximadamente?|65|mg
+¿Cuántas tazas de café se toman en el mundo al día, aproximadamente (en miles de millones)?|2|mil millones
+¿Cuántos kilómetros recorre un coche con un depósito lleno, aproximadamente?|700|km
+¿Cuántos litros tiene el depósito de un coche normal, aproximadamente?|50|litros
+¿Cuántas ruedas tiene un camión tráiler normal, aproximadamente?|18|ruedas
+¿Cuántos pasajeros caben en un Airbus A380, aproximadamente?|550|pasajeros
+¿A cuántos metros vuela un avión comercial, aproximadamente?|10000|metros
+¿A cuántos kilómetros por hora vuela un avión comercial, aproximadamente?|900|km/h
+¿A cuántos kilómetros por hora va un AVE como máximo en España?|300|km/h
+¿Cuántos pisos tiene el Burj Khalifa?|163|pisos
+¿Cuántos escalones tiene la Torre Eiffel hasta el segundo piso?|674|escalones
+¿Cuántas letras tiene la palabra «electroencefalografista»?|23|letras
+¿Cuántos emojis distintos existen, aproximadamente (en miles)?|3,7|mil
+¿Cuántas personas usan WhatsApp en el mundo, aproximadamente (en miles de millones)?|3|mil millones
+¿Cuántos vídeos de YouTube se suben por minuto, en horas de vídeo, aproximadamente?|500|horas
+¿Cuántos kilos pesa un litro de agua?|1|kg
+¿Cuántos gramos pesa un iPhone, aproximadamente?|190|gramos
+¿Cuántos megapíxeles tiene la cámara principal de un móvil de gama alta, aproximadamente (2025)?|48|megapíxeles
+¿Cuántos días tiene el mes más corto de un año bisiesto?|29|días
+¿Cuántos meses tienen 31 días?|7|meses
+¿Cuántos jugadores como máximo pueden jugar al parchís normal?|4|jugadores
+¿Cuántos colores tiene el arcoíris?|7|colores

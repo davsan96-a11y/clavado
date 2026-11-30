@@ -1,0 +1,102 @@
+¿En qué año murió Michael Jackson?|2009
+¿En qué año murió Freddie Mercury?|1991
+¿En qué año murió Elvis Presley?|1977
+¿En qué año fue asesinado John Lennon?|1980
+¿En qué año se separaron los Beatles?|1970
+¿En qué año publicaron los Beatles su primer disco, Please Please Me?|1963
+¿En qué año salió el disco Thriller de Michael Jackson?|1982
+¿En qué año salió la canción Bohemian Rhapsody de Queen?|1975
+¿En qué año tocó Queen en el Live Aid?|1985
+¿En qué año fue el festival de Woodstock?|1969
+¿En qué año murió Kurt Cobain?|1994
+¿En qué año murió Amy Winehouse?|2011
+¿En qué año murió Whitney Houston?|2012
+¿En qué año murió David Bowie?|2016
+¿En qué año murió Prince?|2016
+¿En qué año murió Camilo Sesto?|2019
+¿En qué año murió Rocío Jurado?|2006
+¿En qué año murió Lola Flores?|1995
+¿En qué año murió Camarón de la Isla?|1992
+¿En qué año murió Paco de Lucía?|2014
+¿En qué año murió Mozart?|1791
+¿En qué año nació Mozart?|1756
+¿En qué año nació Beethoven?|1770
+¿En qué año murió Beethoven?|1827
+¿En qué año murió Johann Sebastian Bach?|1750
+¿En qué año se estrenó La flauta mágica de Mozart?|1791
+¿En qué año ganó España Eurovisión con el «La, la, la» de Massiel?|1968
+¿En qué año ganó Salomé Eurovisión con «Vivo cantando» (empate)?|1969
+¿En qué año ganó ABBA Eurovisión con «Waterloo»?|1974
+¿En qué año ganó Loreen Eurovisión con «Euphoria»?|2012
+¿En qué año quedó Chanel tercera en Eurovisión con «SloMo»?|2022
+¿En qué año ganó Rosa Operación Triunfo y fue a Eurovisión con «Europe's Living a Celebration»?|2002
+¿En qué año sacó Shakira «Hips Don't Lie»?|2006
+¿En qué año salió «Despacito» de Luis Fonsi?|2017
+¿En qué año salió «Macarena» de Los del Río (versión original)?|1993
+¿En qué año salió «Aserejé» de Las Ketchup?|2002
+¿En qué año salió «Gangnam Style»?|2012
+¿En qué año salió «Livin' la Vida Loca» de Ricky Martin?|1999
+¿En qué año salió «...Baby One More Time» de Britney Spears?|1998
+¿En qué año salió «Wannabe» de las Spice Girls?|1996
+¿En qué año salió «Like a Virgin» de Madonna?|1984
+¿En qué año salió «Smells Like Teen Spirit» de Nirvana?|1991
+¿En qué año salió «Imagine» de John Lennon?|1971
+¿En qué año salió «Rolling in the Deep» de Adele?|2010
+¿En qué año salió «Shape of You» de Ed Sheeran?|2017
+¿En qué año salió «Bad Guy» de Billie Eilish?|2019
+¿En qué año salió «Blinding Lights» de The Weeknd?|2019
+¿En qué año salió «Motomami» de Rosalía?|2022
+¿En qué año salió «El mal querer» de Rosalía?|2018
+¿En qué año salió «Mediterráneo» de Joan Manuel Serrat (el disco)?|1971
+¿En qué año salió «La flaca» de Jarabe de Palo?|1996
+¿En qué año salió «Corazón espinado» de Santana y Maná?|1999
+¿En qué año salió «Bailando» de Enrique Iglesias?|2014
+¿En qué año salió el primer disco de Mecano?|1982
+¿En qué año salió «Hijo de la Luna» de Mecano (el disco Entre el cielo y el suelo)?|1986
+¿En qué año salió «19 días y 500 noches» de Sabina?|1999
+¿En qué año salió el primer iPod?|2001
+¿En qué año empezó a funcionar Spotify?|2008
+¿En qué año salió a la venta el primer CD de música?|1982
+¿En qué año se inventó el fonógrafo de Edison?|1877
+¿En qué año salió la cinta de casete compacta de Philips?|1963
+¿En qué año se lanzó el Walkman de Sony?|1979
+¿En qué año nació la MTV?|1981
+¿En qué año ganó Bad Bunny su primer Grammy?|2021
+¿Cuántas teclas tiene un piano normal?|88|teclas
+¿Cuántas cuerdas tiene una guitarra española?|6|cuerdas
+¿Cuántas cuerdas tiene un violín?|4|cuerdas
+¿Cuántas cuerdas tiene un bajo eléctrico normal?|4|cuerdas
+¿Cuántas cuerdas tiene un arpa de concierto, aproximadamente?|47|cuerdas
+¿Cuántas sinfonías compuso Beethoven?|9|sinfonías
+¿Cuántas notas musicales hay (do, re, mi…)?|7|notas
+¿Cuántas líneas tiene un pentagrama?|5|líneas
+¿Cuántos tiempos tiene un compás de vals?|3|tiempos
+¿Cuántos miembros tenían los Beatles?|4|miembros
+¿Cuántos miembros tenían las Spice Girls?|5|miembros
+¿Cuántos miembros tenía ABBA?|4|miembros
+¿Cuántos miembros tiene BTS?|7|miembros
+¿Cuántos años tenía Mozart cuando murió?|35|años
+¿Cuántos años tenía Kurt Cobain cuando murió?|27|años
+¿Cuántos Grammy ha ganado Beyoncé (récord, hasta 2025)?|35|Grammy
+¿Cuántos minutos dura Bohemian Rhapsody, aproximadamente?|6|minutos
+¿Cuántas estaciones tiene «Las cuatro estaciones» de Vivaldi?|4|estaciones
+¿En qué año se compusieron Las cuatro estaciones de Vivaldi (publicación)?|1725
+¿Cuántas veces ha ganado España Eurovisión?|2|veces
+¿Cuántas veces ha ganado Irlanda Eurovisión (récord compartido)?|7|veces
+¿Cuántos puntos se dan como máximo en Eurovisión a una canción (los famosos «douze points»)?|12|puntos
+¿Cuántas canciones tiene el disco «Abbey Road» de los Beatles?|17|canciones
+¿Cuántos discos se estima que ha vendido Thriller en el mundo (en millones)?|70|millones
+¿En qué año murió Tina Turner?|2023
+¿En qué año nació Elvis Presley?|1935
+¿En qué año nació Julio Iglesias?|1943
+¿En qué año nació Rosalía?|1992
+¿En qué año nació Alejandro Sanz?|1968
+¿En qué año sacó Alejandro Sanz «Corazón partío»?|1997
+¿En qué año sacó Taylor Swift su primer disco?|2006
+¿En qué año sacó Mariah Carey su primer disco?|1990
+¿En qué año ganó Julio Iglesias el festival de Benidorm con «La vida sigue igual»?|1968
+¿Cuántas personas fueron, aproximadamente, al festival de Woodstock (en miles)?|400|mil
+¿En qué año dio Freddie Mercury su último concierto con Queen (Knebworth)?|1986
+¿En qué año salió «Billie Jean» de Michael Jackson?|1983
+¿En qué año salió «Thriller» como videoclip?|1983
+¿En qué año salió «Sweet Child o' Mine» de Guns N' Roses?|1987

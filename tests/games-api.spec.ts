@@ -1,5 +1,9 @@
 import { test, expect } from '@playwright/test';
+import { readFileSync } from 'node:fs';
 import { rpc } from './helpers';
+
+const bank = (cat: string) =>
+  readFileSync(`supabase/bank/${cat}.txt`, 'utf8').split(String.fromCharCode(10)).map((l) => l.trim()).filter(Boolean).map((l) => l.split('|')[0]);
 
 /** Reglas del servidor de Reflejos, Adivina el número y Subasta de segundos */
 
@@ -53,12 +57,12 @@ test('reflejos: el verde llega al azar; gana el más rápido; salida en falso al
 });
 
 test('adivina el número: banco de años sin repetir, respuesta oculta hasta el final de la ronda', async () => {
-  const all = await room(['G1', 'A', 'B'], { game: 'guess', source: 'years', rounds: 3, no_over: true });
+  const all = await room(['G1', 'A', 'B'], { game: 'guess', source: 'years', rounds: 3, no_over: true, cats: ['historia'] });
   const [h, a, b] = all;
   await rpc('clv_start', w(h));
   let s = await st(a);
   expect(s.phase).toBe('counting');
-  expect(s.question).toMatch(/^¿En qué año/);
+  expect(bank('historia')).toContain(s.question);
   expect(s.answer).toBeUndefined();
   expect(JSON.stringify(s)).not.toContain('"answer":1');
   // Averiguar la respuesta con una ronda de prueba no es posible: se envía y se comprueba al cerrar
@@ -166,4 +170,26 @@ test('subasta: gana quien más aguanta, todos pagan, empate arriba = nadie, bols
   expect(sc[a.id].points).toBeGreaterThanOrEqual(1);
   // El final enseña todas las pujas
   expect(s.history[0].results.find((x: any) => x.player_id === a.id).elapsed_ms).toBe(2500);
+});
+
+test('adivina el número: solo salen preguntas de las categorías elegidas', async () => {
+  const all = await room(['G3', 'A'], { game: 'guess', source: 'years', rounds: 6, cats: ['navidad', 'cifras', 'inventada'] });
+  const [h, a] = all;
+  let s = await st(h);
+  expect([...s.settings.cats].sort()).toEqual(['cifras', 'navidad']); // la inventada se descarta
+  const ok = [...bank('navidad'), ...bank('cifras')];
+  await rpc('clv_start', w(h));
+  const seen = new Set<string>();
+  for (let r = 1; r <= 6; r++) {
+    s = await st(a);
+    expect(s.round).toBe(r);
+    expect(ok).toContain(s.question);
+    seen.add(s.question);
+    await rpc('clv_close_round', { ...w(h), p_round: r });
+    s = await st(h);
+    if (s.unit) expect(typeof s.unit).toBe('string');
+    expect(Number(s.answer)).not.toBeNaN();
+    await rpc('clv_next_round', { ...w(h), p_round: r });
+  }
+  expect(seen.size).toBe(6); // sin repetir
 });

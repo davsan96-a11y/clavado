@@ -1,0 +1,100 @@
+¿Cuántos huesos tiene el cuerpo humano adulto?|206|huesos
+¿Cuántos dientes tiene un adulto (con muelas del juicio)?|32|dientes
+¿Cuántos dientes de leche tiene un niño?|20|dientes
+¿Cuántas veces late el corazón por minuto en reposo, aproximadamente?|70|latidos
+¿Cuántos litros de sangre tiene un adulto, aproximadamente?|5|litros
+¿Cuántas respiraciones hacemos por minuto en reposo, aproximadamente?|15|respiraciones
+¿Cuántos músculos tiene el cuerpo humano, aproximadamente?|650|músculos
+¿Cuántos metros mide el intestino delgado, aproximadamente?|6|metros
+¿Cuántos gramos pesa el cerebro humano, aproximadamente?|1400|gramos
+¿Cuántas vértebras tiene la columna humana?|33|vértebras
+¿Cuántos pares de costillas tenemos?|12|pares
+¿Cuántos sentidos clásicos tiene el ser humano?|5|sentidos
+¿Cuántos cromosomas tiene una persona?|46|cromosomas
+¿Cuántas horas duerme un adulto de media recomendada?|8|horas
+¿Cuántos pelos tiene una cabeza humana, aproximadamente (en miles)?|100|mil
+¿Cuántos milímetros crece el pelo al mes, aproximadamente?|12|mm
+¿Cuántas veces parpadeamos por minuto, aproximadamente?|15|veces
+¿Cuántos meses dura un embarazo humano, aproximadamente?|9|meses
+¿Cuántos kilos pesa un recién nacido de media, aproximadamente?|3,3|kg
+¿Cuántos centímetros mide un recién nacido de media, aproximadamente?|50|cm
+¿Qué porcentaje del cuerpo humano es agua, aproximadamente?|60|%
+¿Cuántos huesos tiene un bebé al nacer, aproximadamente?|300|huesos
+¿Cuántos meses dura el embarazo de un elefante, aproximadamente?|22|meses
+¿Cuántos días dura el embarazo de una gata, aproximadamente?|65|días
+¿Cuántos días tarda en nacer un pollito desde que se pone el huevo (incubación)?|21|días
+¿Cuántos años puede vivir una tortuga gigante de Galápagos, aproximadamente?|100|años
+¿Cuántos años vive un perro de media, aproximadamente?|13|años
+¿Cuántos años vive un gato de media, aproximadamente?|15|años
+¿Cuántos años vive un hámster, aproximadamente?|2|años
+¿Cuántos años puede vivir un loro gris, aproximadamente?|50|años
+¿Cuántas horas al día duerme un koala, aproximadamente?|20|horas
+¿Cuántas horas al día duerme un gato, aproximadamente?|15|horas
+¿Cuántas patas tiene una araña?|8|patas
+¿Cuántas patas tiene un insecto?|6|patas
+¿Cuántos brazos tiene un pulpo?|8|brazos
+¿Cuántos corazones tiene un pulpo?|3|corazones
+¿Cuántos brazos tiene una estrella de mar normal?|5|brazos
+¿Cuántas jorobas tiene un dromedario?|1|jorobas
+¿Cuántas jorobas tiene un camello bactriano?|2|jorobas
+¿Cuántos estómagos (cavidades) tiene una vaca?|4|cavidades
+¿Cuántos litros de leche da una vaca lechera al día, aproximadamente?|30|litros
+¿Cuántos huevos pone una gallina al año, aproximadamente?|300|huevos
+¿Cuántos metros mide una jirafa adulta, aproximadamente?|5|metros
+¿Cuántos metros mide una ballena azul, aproximadamente?|30|metros
+¿Cuántas toneladas pesa una ballena azul, aproximadamente?|150|toneladas
+¿Cuántas toneladas pesa un elefante africano macho, aproximadamente?|6|toneladas
+¿Cuántos kilos pesa un oso polar macho, aproximadamente?|500|kg
+¿Cuántos kilos pesa un león macho, aproximadamente?|190|kg
+¿Cuántos kilos pesa un avestruz, aproximadamente?|120|kg
+¿Cuántos gramos pesa un colibrí, aproximadamente?|3|gramos
+¿Cuántos gramos pesa un huevo de gallina, aproximadamente?|60|gramos
+¿Cuántos kilos pesa un huevo de avestruz, aproximadamente?|1,4|kg
+¿A cuántos kilómetros por hora corre un guepardo, aproximadamente?|110|km/h
+¿A cuántos kilómetros por hora vuela en picado un halcón peregrino, aproximadamente?|380|km/h
+¿A cuántos kilómetros por hora corre un caballo de carreras, aproximadamente?|70|km/h
+¿A cuántos kilómetros por hora corre un avestruz, aproximadamente?|70|km/h
+¿A cuántos metros por hora va un caracol, aproximadamente?|50|m/h
+¿A cuántos kilómetros por hora corrió Usain Bolt en su récord (velocidad punta), aproximadamente?|44|km/h
+¿Cuántos dientes puede tener un tiburón a lo largo de su vida, aproximadamente (en miles)?|30|mil
+¿Cuántos ojos tiene una araña normalmente?|8|ojos
+¿Cuántas alas tiene una abeja?|4|alas
+¿Cuántas veces por segundo bate las alas un colibrí, aproximadamente?|50|veces
+¿Cuántas abejas viven en una colmena en verano, aproximadamente (en miles)?|50|mil
+¿Cuántos kilos de bambú come un panda al día, aproximadamente?|15|kg
+¿Cuántos litros de agua puede beber un camello de una vez, aproximadamente?|100|litros
+¿Cuántos días vive una mosca doméstica, aproximadamente?|28|días
+¿Cuántos centímetros puede saltar una pulga, aproximadamente?|30|cm
+¿Cuántos metros puede saltar un canguro de longitud, aproximadamente?|8|metros
+¿Cuántas especies de pingüinos hay, aproximadamente?|18|especies
+¿Cuántas especies de mamíferos hay, aproximadamente?|6400|especies
+¿Cuántos tipos de grupo sanguíneo ABO hay?|4|grupos
+¿Cuántas razas de perro reconoce la FCI, aproximadamente?|350|razas
+¿Cuántos cachorros tiene una perra de media en una camada?|6|cachorros
+¿Cuántos kilos pesa un gato doméstico adulto, aproximadamente?|4|kg
+¿Cuántos bigotes tiene un gato, aproximadamente?|24|bigotes
+¿Cuántas uñas tiene un perro en total (normalmente, con espolones)?|18|uñas
+¿Cuántos dedos tiene un caballo en cada pata?|1|dedo
+¿Cuántos metros de altura alcanza el árbol más alto conocido (secuoya Hyperion), aproximadamente?|116|metros
+¿Cuántos años tiene el árbol vivo más antiguo conocido (un pino longevo), aproximadamente?|4800|años
+¿Cuántos metros mide de largo la anaconda más grande, aproximadamente?|9|metros
+¿Cuántos años vivía un dinosaurio Tiranosaurio rex, aproximadamente?|30|años
+¿Hace cuántos millones de años se extinguieron los dinosaurios?|66|millones de años
+¿Cuántos metros medía un Tiranosaurio rex de largo, aproximadamente?|12|metros
+¿Cuántos kilos de comida come un elefante al día, aproximadamente?|150|kg
+¿Cuántas horas al día duerme un elefante en libertad, aproximadamente?|2|horas
+¿Cuántos huevos pone una tortuga marina por nidada, aproximadamente?|100|huevos
+¿Cuántos colores distintos puede ver el ojo humano, aproximadamente (en millones)?|1|millón
+¿Cuántas papilas gustativas tenemos, aproximadamente (en miles)?|10|mil
+¿Cuántos kilómetros de vasos sanguíneos tiene el cuerpo, aproximadamente (en miles)?|100|mil km
+¿Cuántos litros de saliva producimos al día, aproximadamente?|1|litro
+¿Cuántos pasos se recomiendan andar al día?|10000|pasos
+¿Cuántos litros de agua se recomienda beber al día, aproximadamente?|2|litros
+¿Cuántos años vive de media una persona en España, aproximadamente?|83|años
+¿Cuántos años tenía la persona más longeva de la historia (Jeanne Calment)?|122|años
+¿Cuántos centímetros mide la persona más alta de la historia (Robert Wadlow), aproximadamente?|272|cm
+¿Cuántas calorías necesita un adulto al día, aproximadamente?|2000|kcal
+¿Cuántas veces late el corazón de un colibrí por minuto, aproximadamente?|1200|latidos
+¿Cuántas patas tiene una escolopendra común?|42|patas
+¿Cuántas toneladas de comida come una ballena azul al día, aproximadamente?|4|toneladas
+¿Cuántos brazos y tentáculos tiene un calamar en total?|10|tentáculos

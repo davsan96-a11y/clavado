@@ -1,3 +1,4 @@
+import { BANK_CATS, BANK_TOTAL } from '../lib/bankCats';
 import { useEffect, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
 import { api } from '../lib/api';
@@ -130,7 +131,7 @@ function SettingsSummary({ state }: PhaseProps) {
           <span className="chip">{s.clock === 'fade' ? 'Cronómetro que se oculta' : 'Cronómetro visible'}</span>
         )}
         {s.game === 'guess' && (
-          <span className="chip">{s.source === 'years' ? '¿En qué año…?' : 'Preguntas del anfitrión'}</span>
+          <span className="chip" data-testid="cats-summary">{s.source === 'years' ? catsLabel(s.cats) : 'Preguntas del anfitrión'}</span>
         )}
         {s.game === 'auction' && <span className="chip">Bolsa de {humanTime(s.bank_ms)}</span>}
         {s.no_over && (s.game === 'blind' || s.game === 'guess') && <span className="chip">Sin pasarse</span>}
@@ -430,17 +431,45 @@ function QuestionsEditor({
           label="De dónde salen las preguntas"
           value={s.source}
           options={[
-            ['years', '¿En qué año…?'],
+            ['years', 'Por categorías'],
             ['custom', 'Las mías'],
           ]}
           onChange={(v) => update({ source: v as Settings['source'] })}
         />
       </Row>
       {s.source === 'years' ? (
-        <p className="muted small">
-          76 preguntas de historia, deporte, cine y tecnología («¿En qué año cayó el Muro de Berlín?»). No se
-          repiten en la partida.
-        </p>
+        <>
+          <p className="muted small">
+            {BANK_TOTAL} preguntas de fechas y cifras («¿En qué año cayó el Muro de Berlín?», «¿Cuántos huesos tiene
+            el cuerpo?»). Elige las categorías; no se repiten en la partida.
+          </p>
+          <div className="cat-grid" role="group" aria-label="Categorías">
+            <button
+              className={`cat-btn ${s.cats.length === 0 ? 'is-on' : ''}`}
+              aria-pressed={s.cats.length === 0}
+              onClick={() => s.cats.length && update({ cats: [] })}
+            >
+              🎲 Todas <span className="muted small">{BANK_TOTAL}</span>
+            </button>
+            {BANK_CATS.map((c) => {
+              const on = s.cats.includes(c.id);
+              return (
+                <button
+                  key={c.id}
+                  className={`cat-btn ${on ? 'is-on' : ''}`}
+                  aria-pressed={on}
+                  data-testid={`cat-${c.id}`}
+                  onClick={() => {
+                    const next = on ? s.cats.filter((x) => x !== c.id) : [...s.cats, c.id];
+                    update({ cats: next.length === BANK_CATS.length ? [] : next });
+                  }}
+                >
+                  {c.icon} {c.name} <span className="muted small">{c.count}</span>
+                </button>
+              );
+            })}
+          </div>
+        </>
       ) : (
         <>
           <p className="muted small">
@@ -607,4 +636,12 @@ function SecondsInput({ label, ms, onCommit }: { label: string; ms: number; onCo
       onKeyDown={(e) => e.key === 'Enter' && (e.target as HTMLInputElement).blur()}
     />
   );
+}
+
+/** "Todas las categorías" o "🎬 Cine y series, 🎵 Música" */
+function catsLabel(cats: string[] | undefined) {
+  if (!cats || cats.length === 0) return `🎲 Todas las categorías`;
+  return BANK_CATS.filter((c) => cats.includes(c.id))
+    .map((c) => `${c.icon} ${c.name}`)
+    .join(', ');
 }

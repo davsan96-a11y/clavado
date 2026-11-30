@@ -16,6 +16,8 @@ export interface Settings {
   clock: 'hidden' | 'fade' | 'visible';
   /** Adivina el número: banco de años o preguntas propias */
   source: 'years' | 'custom';
+  /** Categorías del banco (vacío = todas) */
+  cats: string[];
   /** Subasta: bolsa de tiempo de cada jugador */
   bank_ms: number;
   mode: GameMode;

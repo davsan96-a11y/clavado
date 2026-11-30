@@ -84,3 +84,10 @@ drop table if exists clv_attempts, clv_rounds, clv_room_signal, clv_bank_years c
 alter table if exists clv_rooms drop constraint if exists clv_rooms_chooser_fk;
 drop table if exists clv_players, clv_rooms cascade;
 ```
+
+## Banco de Adivina el número
+
+1.027 preguntas de fechas y cifras en 10 categorías (100+ cada una), en `supabase/bank/*.txt`
+(una por línea: `pregunta|respuesta|unidad`; las de año empiezan por «¿En qué año»).
+Para ampliar: añade líneas, ejecuta `python scripts/bank.py` (regenera `src/lib/bankCats.ts` y
+`supabase/migrations/007_clv_bank_data.sql`) y aplica esa migración en Supabase; las que ya existen se actualizan.

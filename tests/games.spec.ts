@@ -97,14 +97,21 @@ test('reto del 10: el cronómetro se ve y desaparece a los 3 s', async ({ browse
 test('adivina el número: años y preguntas propias', async ({ browser }) => {
   const { host, code, others, all } = await setup(browser, [['Host', '🦊'], ['Ana', '🐮']], /Adivina el número/);
   const [ana] = others;
-  await setSettings(host, code, { rounds: 3 });
+  await host.page.getByTestId('cat-navidad').click();
+  await host.page.getByTestId('cat-cine').click();
+  await expect(ana.page.getByTestId('cats-summary')).toHaveText('🎬 Cine y series, 🎄 Navidad');
+  await shot(host, '65-adivina-categorias');
+  await host.page.getByTestId('cat-navidad').click();
+  await host.page.getByTestId('cat-cine').click();
+  await expect(ana.page.getByTestId('cats-summary')).toHaveText('🎲 Todas las categorías');
+  await setSettings(host, code, { rounds: 3, cats: ['historia'] });
   await host.page.getByRole('button', { name: /^Empezar ·/ }).click();
   await waitPhase(all, 'counting');
-  await expect(ana.page.getByTestId('question')).toContainText('¿En qué año');
+  await expect(ana.page.getByTestId('question')).not.toBeEmpty();
   await shot(ana, '66-adivina-pregunta');
   await ana.page.getByLabel('Tu respuesta').fill('1.985');
   await ana.page.getByRole('button', { name: 'Enviar' }).click();
-  await expect(ana.page.getByText('Has dicho 1985')).toBeVisible();
+  await expect(ana.page.getByText(/Has dicho 1\.?985/)).toBeVisible();
   await host.page.getByLabel('Tu respuesta').fill('1900');
   await host.page.getByRole('button', { name: 'Enviar' }).click();
   await waitPhase(all, 'results');
