@@ -33,7 +33,7 @@ export function Final({ state, session, run }: PhaseProps) {
     <div className={`page ${state.is_host ? 'has-hostbar' : ''}`}>
       <Logo small />
       <h1 className="title center">{elim ? '¡Último en pie!' : '¡Resultados finales!'}</h1>
-      <p className="center muted">{gameInfo(game).icon} {gameInfo(game).name}</p>
+      <p className="center muted">{gameInfo(game, state.settings.input).icon} {gameInfo(game, state.settings.input).name}</p>
 
       {scores.length > 0 && (
         <div className="podium" data-testid="final-podium">

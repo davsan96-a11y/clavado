@@ -93,7 +93,7 @@ export function Lobby(props: PhaseProps) {
               await run(() => api.start(session));
             }}
           >
-            Empezar · {gameInfo(state.settings.game).name}
+            Empezar · {gameInfo(state.settings.game, state.settings.input).name}
           </HostButton>
         </HostBar>
       )}
@@ -103,7 +103,7 @@ export function Lobby(props: PhaseProps) {
 
 function SettingsSummary({ state }: PhaseProps) {
   const s = state.settings;
-  const g = gameInfo(s.game);
+  const g = gameInfo(s.game, s.input);
   const m = modeInfo(effectiveMode(s));
   return (
     <div className="card" data-testid="settings-summary">
@@ -168,21 +168,24 @@ function SettingsEditor({ state, session, run, refresh }: PhaseProps) {
       <div className="card">
         <span className="label">Juego</span>
         <div className="mode-grid" role="radiogroup" aria-label="Juego">
-          {GAMES.map((x) => (
+          {GAMES.map((x) => {
+            const on = g === x.id && (!x.input || x.input === (s.input ?? 'type'));
+            return (
             <button
-              key={x.id}
+              key={x.id + (x.input ?? '')}
               role="radio"
-              aria-checked={g === x.id}
-              className={`mode-btn game-btn ${g === x.id ? 'is-on' : ''}`}
-              onClick={() => g !== x.id && update({ game: x.id })}
+              aria-checked={on}
+              className={`mode-btn game-btn ${on ? 'is-on' : ''}`}
+              onClick={() => !on && update(x.input ? { game: x.id, input: x.input } : { game: x.id })}
             >
               <span className="mode-icon">{x.icon}</span>
               <b>{x.name}</b>
               <span className="small muted">{x.desc}</span>
             </button>
-          ))}
+            );
+          })}
         </div>
-        <p className="muted small">{gameInfo(g).howto}</p>
+        <p className="muted small">{gameInfo(g, s.input).howto}</p>
       </div>
 
       {modes.length > 1 && (

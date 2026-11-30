@@ -190,3 +190,44 @@ test('subasta: pujas ocultas, todos pagan y el final las enseña', async ({ brow
   expect(sc[bea.id!].spent).toBe(0);
   await expect(bea.page.getByText('Todas las pujas')).toBeVisible();
 });
+
+test('a ojo: barrita que sube a millones y baja a unidades', async ({ browser }) => {
+  const { host, code, others, all } = await setup(browser, [['Host', '🦊'], ['Ana', '🐷']], /Adivina el número/);
+  const [ana] = others;
+  await host.page.getByRole('radio', { name: /A ojo/ }).click();
+  await expect(ana.page.getByTestId('settings-summary')).toContainText('A ojo');
+  await setSettings(host, code, { rounds: 3 });
+  await host.page.getByRole('button', { name: /^Empezar · A ojo/ }).click();
+  await waitPhase(all, 'counting');
+  const q = await ana.page.getByTestId('question').textContent();
+  expect(q).not.toMatch(/^¿En qué año/);
+  const pad = ana.page.getByTestId('slider');
+  const val = async () => Number(await pad.getAttribute('aria-valuenow'));
+  expect(await val()).toBe(100);
+  const box = (await pad.boundingBox())!;
+  const x = box.x + box.width / 2;
+  // Subir 4 tramos de 70 px: ×10.000 → 1 millón
+  await ana.page.mouse.move(x, box.y + box.height - 10);
+  await ana.page.mouse.down();
+  await ana.page.mouse.move(x, box.y + box.height - 10 - 280, { steps: 10 });
+  await ana.page.mouse.up();
+  expect(await val()).toBe(1000000);
+  await expect(ana.page.getByTestId('est-value')).toContainText('1 millón');
+  await shot(ana, '68-a-ojo-barrita');
+  // Bajar: más pequeño
+  await ana.page.mouse.move(x, box.y + 10);
+  await ana.page.mouse.down();
+  await ana.page.mouse.move(x, box.y + 10 + 140, { steps: 10 });
+  await ana.page.mouse.up();
+  expect(await val()).toBe(10000);
+  await ana.page.getByRole('button', { name: 'Un poco más' }).click();
+  expect(await val()).toBe(10100);
+  await ana.page.getByRole('button', { name: /^Enviar/ }).click();
+  await expect(ana.page.getByText('Has dicho 10.100', { exact: false })).toBeVisible();
+  await host.page.getByRole('button', { name: /^Enviar/ }).click();
+  await waitPhase(all, 'results');
+  const s = await stateOf(host, code);
+  const mine = s.round_results.find((r: any) => r.player_id === ana.id);
+  expect(Number(mine.answer)).toBe(10100);
+  await shot(ana, '69-a-ojo-resultados');
+});

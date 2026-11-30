@@ -18,6 +18,8 @@ export interface Settings {
   source: 'years' | 'custom';
   /** Categorías del banco (vacío = todas) */
   cats: string[];
+  /** Adivina el número: escribir la cifra o «A ojo» con la barrita */
+  input: 'type' | 'slider';
   /** Subasta: bolsa de tiempo de cada jugador */
   bank_ms: number;
   mode: GameMode;

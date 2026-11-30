@@ -1,6 +1,6 @@
 import type { GameKind, GameMode, GameState, Player, Precision, RoundResult, Settings } from './types';
 
-export const GAMES: { id: GameKind; icon: string; name: string; desc: string; howto: string }[] = [
+export const GAMES: { id: GameKind; input?: Settings['input']; icon: string; name: string; desc: string; howto: string }[] = [
   {
     id: 'blind',
     icon: '⏱️',
@@ -17,10 +17,20 @@ export const GAMES: { id: GameKind; icon: string; name: string; desc: string; ho
   },
   {
     id: 'guess',
+    input: 'type',
     icon: '🔢',
     name: 'Adivina el número',
     desc: 'Años o tus propias preguntas',
     howto: 'Sale una pregunta con respuesta numérica (¿en qué año…?, ¿cuánto cuesta…?). Escribe tu número: gana quien más se acerque.',
+  },
+  {
+    id: 'guess',
+    input: 'slider',
+    icon: '👁️',
+    name: 'A ojo',
+    desc: 'Desliza la barrita hasta la cifra',
+    howto:
+      'Sale una pregunta de cifras (¿cuántas toneladas de…?). Arrastra hacia arriba para ir a miles, millones… y hacia abajo para números pequeños. Gana quien más se acerque.',
   },
   {
     id: 'auction',
@@ -31,7 +41,8 @@ export const GAMES: { id: GameKind; icon: string; name: string; desc: string; ho
   },
 ];
 
-export const gameInfo = (g: GameKind) => GAMES.find((x) => x.id === g) ?? GAMES[0];
+export const gameInfo = (g: GameKind, input?: Settings['input']) =>
+  GAMES.find((x) => x.id === g && (!x.input || x.input === (input ?? 'type'))) ?? GAMES[0];
 
 /** Modos que tienen sentido en cada juego */
 export function modesFor(g: GameKind): GameMode[] {

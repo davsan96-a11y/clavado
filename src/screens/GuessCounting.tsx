@@ -5,6 +5,7 @@ import { fmtNum, roundLabel } from '../lib/game';
 import { DoneScreen } from '../components/Blind';
 import { useSecondsLeft, useUi } from '../components/ui';
 import { GameFooter } from '../components/GameFooter';
+import { Estimator } from '../components/Estimator';
 import type { PhaseProps } from './Game';
 
 /** "3,49" o "3.49" → 3.49; "12.000" (miles) → 12000; "1.969" → 1969 */
@@ -64,6 +65,18 @@ export function GuessCounting({ state, session, run }: PhaseProps) {
           {state.question}
         </p>
       </div>
+      {state.settings.input === 'slider' ? (
+        <Estimator
+          unit={state.unit}
+          busy={busy}
+          onSend={async (v) => {
+            setBusy(true);
+            await run(() => api.answer(session, state.round, v));
+            setBusy(false);
+          }}
+        />
+      ) : (
+      <>
       <label className="field">
         <span className="label">Tu respuesta{state.unit ? ` (${state.unit})` : ''}</span>
         <div className="answer-row">
@@ -84,6 +97,8 @@ export function GuessCounting({ state, session, run }: PhaseProps) {
       <button className="btn btn-primary" type="submit" disabled={busy || !txt.trim()}>
         Enviar
       </button>
+      </>
+      )}
       <p className="center muted small">
         Quedan <b data-testid="guess-left">{left}</b> s · {(state.done_ids ?? []).length} de{' '}
         {(state.participant_ids ?? []).length} han contestado

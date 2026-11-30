@@ -1747,3 +1747,72 @@ p {
   background: color-mix(in srgb, var(--accent) 18%, var(--surface));
   font-weight: 700;
 }
+
+/* A ojo: barrita */
+.estimator {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.est-value {
+  text-align: center;
+  font-size: 2rem;
+  min-height: 2.6rem;
+  font-variant-numeric: tabular-nums;
+}
+.est-body {
+  display: grid;
+  grid-template-columns: 1fr 96px;
+  gap: 10px;
+  height: 300px;
+}
+.est-pad {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  border: 2px dashed var(--border);
+  border-radius: 16px;
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px;
+  cursor: ns-resize;
+}
+.est-grip {
+  font-size: 2.4rem;
+  color: var(--accent);
+}
+.est-hint {
+  font-weight: 700;
+  color: var(--muted, #888);
+}
+.est-bar {
+  position: relative;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 2px solid var(--border);
+  overflow: hidden;
+}
+.est-fill {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 14px;
+  background: var(--accent);
+  transition: height 0.05s linear;
+}
+.est-mark {
+  position: absolute;
+  left: 20px;
+  transform: translateY(50%);
+  font-size: 0.62rem;
+  white-space: nowrap;
+  opacity: 0.75;
+}
+.est-fine {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}

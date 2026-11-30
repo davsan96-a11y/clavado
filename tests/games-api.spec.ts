@@ -193,3 +193,17 @@ test('adivina el número: solo salen preguntas de las categorías elegidas', asy
   }
   expect(seen.size).toBe(6); // sin repetir
 });
+
+test('a ojo: sin preguntas de años ni negativas', async () => {
+  const all = await room(['G4', 'A'], { game: 'guess', source: 'years', input: 'slider', rounds: 8, cats: ['historia', 'ciencia'] });
+  const [h] = all;
+  expect((await st(h)).settings.input).toBe('slider');
+  await rpc('clv_start', w(h));
+  for (let r = 1; r <= 8; r++) {
+    const s = await st(h);
+    expect(s.question).not.toMatch(/^¿En qué año/);
+    await rpc('clv_close_round', { ...w(h), p_round: r });
+    expect(Number((await st(h)).answer)).toBeGreaterThan(0);
+    await rpc('clv_next_round', { ...w(h), p_round: r });
+  }
+});
