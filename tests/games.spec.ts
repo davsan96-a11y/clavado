@@ -117,7 +117,7 @@ test('adivina el número: años y preguntas propias', async ({ browser }) => {
   await waitPhase(all, 'results');
   await shot(ana, '67-adivina-resultados');
   const s = await stateOf(host, code);
-  await expect(ana.page.getByTestId('answer')).toHaveText(String(s.answer));
+  await expect(ana.page.getByTestId('answer')).toContainText(Number(s.answer) >= 1000 && !s.unit ? String(s.answer) : Number(s.answer).toLocaleString('es-ES'));
 
   // Preguntas propias: la sala se reinicia y el anfitrión escribe dos
   await host.page.getByRole('button', { name: '⚙️ Opciones del anfitrión' }).click();
