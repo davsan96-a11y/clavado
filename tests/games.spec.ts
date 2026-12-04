@@ -232,3 +232,26 @@ test('a ojo: barrita que sube a millones y baja a unidades', async ({ browser })
   expect(Number(mine.answer)).toBe(10100);
   await shot(ana, '69-a-ojo-resultados');
 });
+
+test('subasta con bolsa oculta: nadie ve lo que le queda', async ({ browser }) => {
+  const { host, code, others, all } = await setup(browser, [['Host', '🦊'], ['Ana', '🐰']], /Subasta/);
+  const [ana] = others;
+  await host.page.getByRole('radio', { name: '🤫 Oculto' }).click();
+  await expect(host.page.getByTestId('bank-hidden-help')).toBeVisible();
+  await expect(ana.page.getByTestId('settings-summary')).toContainText('Bolsa oculta');
+  await setSettings(host, code, { rounds: 3, bank_ms: 30000 });
+  await host.page.getByRole('button', { name: /^Empezar ·/ }).click();
+  await waitPhase(all, 'target');
+  await expect(ana.page.getByTestId('bank-hidden')).toBeVisible();
+  await expect(ana.page.getByTestId('bank-left')).toHaveCount(0);
+  for (const p of all) await p.page.getByRole('button', { name: 'Listo', exact: true }).click();
+  await waitPhase(all, 'counting');
+  await pressAt(ana.page, 'hold-button', 'pointerdown', null);
+  await expect(ana.page.getByTestId('auction-hidden')).toBeVisible();
+  await expect(ana.page.getByText(/Te quedan/)).toHaveCount(0);
+  await shot(ana, '74-subasta-oculta');
+  await pressAt(ana.page, 'hold-button', 'pointerup', 1200);
+  await waitPhase(all, 'results');
+  await expect(ana.page.getByText('Lo que te queda, de cabeza')).toBeVisible();
+  await expect(ana.page.getByText(/en la bolsa/)).toHaveCount(0);
+});

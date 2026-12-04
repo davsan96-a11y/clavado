@@ -134,9 +134,13 @@ function MyResult({ state, r }: { state: GameState; r: RoundResult }) {
         <span className="muted">
           {r.rank === 1 ? '¡Te llevas el premio!' : (r.elapsed_ms ?? 0) > 0 ? 'Pagado… sin premio' : 'No pujaste'}
         </span>
-        <span className="muted small">
-          Te quedan <b className="mono">{formatTime(state.my_bank_left ?? 0)}</b> en la bolsa
-        </span>
+        {state.settings.bank_hidden ? (
+          <span className="muted small">🤫 Lo que te queda, de cabeza</span>
+        ) : (
+          <span className="muted small">
+            Te quedan <b className="mono">{formatTime(state.my_bank_left ?? 0)}</b> en la bolsa
+          </span>
+        )}
       </>
     );
   } else if (g === 'reflex') {

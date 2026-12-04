@@ -20,6 +20,8 @@ export interface Settings {
   cats: string[];
   /** Adivina el número: escribir la cifra o «A ojo» con la barrita */
   input: 'type' | 'slider';
+  /** Subasta: no se ve lo que queda en la bolsa (hay que llevar la cuenta de cabeza) */
+  bank_hidden: boolean;
   /** Subasta: bolsa de tiempo de cada jugador */
   bank_ms: number;
   mode: GameMode;

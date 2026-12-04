@@ -135,6 +135,7 @@ function SettingsSummary({ state }: PhaseProps) {
           <span className="chip" data-testid="cats-summary">{s.source === 'years' ? catsLabel(s.cats) : 'Preguntas del anfitrión'}</span>
         )}
         {s.game === 'auction' && <span className="chip">Bolsa de {humanTime(s.bank_ms)}</span>}
+        {s.game === 'auction' && s.bank_hidden && <span className="chip">🤫 Bolsa oculta</span>}
         {s.no_over && (s.game === 'blind' || s.game === 'guess') && <span className="chip">Sin pasarse</span>}
       </div>
     </div>
@@ -252,6 +253,23 @@ function SettingsEditor({ state, session, run, refresh }: PhaseProps) {
                 onChange={(v) => update({ bank_ms: Number(v) })}
               />
             </Row>
+            <Row label="Lo que te queda">
+              <Seg
+                label="Lo que te queda en la bolsa"
+                value={s.bank_hidden ? 'hidden' : 'visible'}
+                options={[
+                  ['visible', 'Se ve'],
+                  ['hidden', '🤫 Oculto'],
+                ]}
+                onChange={(v) => update({ bank_hidden: v === 'hidden' })}
+              />
+            </Row>
+            {s.bank_hidden && (
+              <p className="muted small" data-testid="bank-hidden-help">
+                Nadie ve cuánto le queda ni cuánto lleva pulsado: cada uno tiene que llevar la cuenta de cabeza. Si
+                se te acaba la bolsa mientras pulsas, tu puja se corta ahí.
+              </p>
+            )}
             <p className="muted small">
               Cada ronda se subasta un premio de 1 a 3 ⭐. Gana quien más estrellas tenga; si hay empate, quien
               menos tiempo haya gastado.

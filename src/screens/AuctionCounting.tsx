@@ -147,6 +147,12 @@ export function AuctionCounting({ state, session, run, refresh }: PhaseProps) {
         <div className="countdown-num auction-count" data-testid="countdown" key={count ?? 'x'}>
           {count === null || count > 3 ? 'Pon el dedo' : count}
         </div>
+      ) : state.settings.bank_hidden ? (
+        <div className="auction-live" data-testid="auction-hidden">
+          <span className="muted small">🤫 Bolsa oculta</span>
+          <span className="auction-time">{holding ? '…' : '—'}</span>
+          <span className="muted small">Cuenta de cabeza</span>
+        </div>
       ) : (
         <div className="auction-live">
           <span className="muted small">Llevas</span>
@@ -182,7 +188,8 @@ export function AuctionCounting({ state, session, run, refresh }: PhaseProps) {
         {holding ? (started ? 'Suelta cuando quieras' : 'Mantén…') : started ? '—' : 'Mantén pulsado'}
       </button>
       <p className="center muted small">
-        Tu bolsa: {formatTime(bank)} · Si no estás pulsando en el 0, no pujas.
+        {state.settings.bank_hidden ? 'Tu bolsa está oculta' : `Tu bolsa: ${formatTime(bank)}`} · Si no estás pulsando en
+        el 0, no pujas.
       </p>
     </div>
   );

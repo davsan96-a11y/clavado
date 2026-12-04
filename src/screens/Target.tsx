@@ -50,7 +50,11 @@ export function Target({ state, session, run }: PhaseProps) {
           </p>
           <div className="bank-box">
             <span className="muted small">Tu bolsa</span>
-            <TimeDisplay ms={state.my_bank_left ?? 0} size="md" caption={false} testId="bank-left" />
+            {state.settings.bank_hidden ? (
+              <b data-testid="bank-hidden">🤫 Oculta: llévala de cabeza</b>
+            ) : (
+              <TimeDisplay ms={state.my_bank_left ?? 0} size="md" caption={false} testId="bank-left" />
+            )}
           </div>
           <p className="center muted small">
             En el 0, mantén el dedo pulsado. Gana quien suelte el último, pero todos pagan lo que aguantaron.
