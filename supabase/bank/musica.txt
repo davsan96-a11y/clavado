@@ -100,3 +100,15 @@
 ¿En qué año salió «Billie Jean» de Michael Jackson?|1983
 ¿En qué año salió «Thriller» como videoclip?|1983
 ¿En qué año salió «Sweet Child o' Mine» de Guns N' Roses?|1987
+¿En qué año se publicó «Thriller» de Michael Jackson?|1982
+¿En qué año se celebró el festival de Woodstock?|1969
+¿En qué año ganó España Eurovisión con «La, la, la»?|1968
+¿En qué año se publicó «Bohemian Rhapsody»?|1975
+¿En qué año se publicó «Despacito»?|2017
+¿En qué año se lanzó Spotify?|2008
+¿Cuántas teclas tiene un piano estándar?|88|teclas
+¿Cuántas notas musicales hay en la escala do-re-mi?|7|notas
+¿Cuántos músicos suele tener una orquesta sinfónica grande, aproximadamente?|100|músicos
+¿Cuántos tubos tiene, aproximadamente, el órgano más grande del mundo (Boardwalk Hall)?|33000|tubos
+¿Cuántas veces ha ganado Irlanda Eurovisión?|7|veces
+¿Cuántos minutos dura, aproximadamente, «Bohemian Rhapsody»?|6|minutos

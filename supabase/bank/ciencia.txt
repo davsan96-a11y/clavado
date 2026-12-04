@@ -99,3 +99,22 @@
 ¿Cuántos días duró el viaje del Apolo 11 (de despegue a amerizaje)?|8|días
 ¿Cuántos premios Nobel ganó Marie Curie?|2|premios
 ¿Cuántos años vivió Albert Einstein?|76|años
+¿En qué año se inventó el teléfono (patente de Bell)?|1876
+¿En qué año voló por primera vez el avión de los hermanos Wright?|1903
+¿En qué año se lanzó el Sputnik?|1957
+¿En qué año se lanzó el primer iPhone?|2007
+¿En qué año se creó la World Wide Web?|1989
+¿En qué año se clonó a la oveja Dolly (nacimiento)?|1996
+¿En qué año publicó Darwin «El origen de las especies»?|1859
+¿En qué año se lanzó el telescopio Hubble?|1990
+¿Cuántos elementos tiene la tabla periódica?|118|elementos
+¿Cuántos planetas hay en el sistema solar?|8|planetas
+¿A cuántos kilómetros está la Luna de la Tierra, de media?|384400|km
+¿A cuántos millones de kilómetros está el Sol de la Tierra, de media?|150|millones de km
+¿Cuántos kilómetros por segundo recorre la luz, aproximadamente?|300000|km/s
+¿A cuántos grados bajo cero está el cero absoluto (en ºC, redondeado)?|273|ºC bajo cero
+¿Cuántas lunas conocidas tiene Marte?|2|lunas
+¿Cuántos días tarda Marte en dar una vuelta al Sol, aproximadamente?|687|días
+¿Cuántos megabytes tiene un gigabyte (en sistema binario)?|1024|MB
+¿Cuántos años luz hay hasta la estrella más cercana después del Sol (Próxima Centauri), aproximadamente?|4,2|años luz
+¿Cuántas personas han pisado la Luna?|12|personas

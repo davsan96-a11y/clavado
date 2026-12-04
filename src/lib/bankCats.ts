@@ -4,62 +4,62 @@ export const BANK_CATS = [
     "id": "historia",
     "icon": "📜",
     "name": "Historia",
-    "count": 108
+    "count": 119
   },
   {
     "id": "cine",
     "icon": "🎬",
     "name": "Cine y series",
-    "count": 101
+    "count": 124
   },
   {
     "id": "musica",
     "icon": "🎵",
     "name": "Música",
-    "count": 102
+    "count": 114
   },
   {
     "id": "ciencia",
     "icon": "🔬",
     "name": "Ciencia y tecnología",
-    "count": 101
+    "count": 120
   },
   {
     "id": "deporte",
     "icon": "⚽",
     "name": "Deportes",
-    "count": 101
+    "count": 112
   },
   {
     "id": "geo",
     "icon": "🌍",
     "name": "Geografía",
-    "count": 104
+    "count": 117
   },
   {
     "id": "animales",
     "icon": "🐾",
     "name": "Animales y cuerpo humano",
-    "count": 100
+    "count": 113
   },
   {
     "id": "espana",
     "icon": "🇪🇸",
     "name": "España",
-    "count": 102
+    "count": 118
   },
   {
     "id": "navidad",
     "icon": "🎄",
     "name": "Navidad",
-    "count": 105
+    "count": 124
   },
   {
     "id": "cifras",
     "icon": "🔢",
     "name": "Cifras del día a día",
-    "count": 103
+    "count": 118
   }
 ];
 
-export const BANK_TOTAL = 1027;
+export const BANK_TOTAL = 1179;

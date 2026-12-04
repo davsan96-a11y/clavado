@@ -106,3 +106,14 @@
 ¿Cuántos años estuvo Nelson Mandela en la cárcel?|27|años
 ¿Cuántos años reinó Isabel II del Reino Unido?|70|años
 ¿Cuántos días duró el primer viaje de Colón hasta llegar a América (desde Canarias)?|36|días
+¿En qué año murió Napoleón Bonaparte?|1821
+¿En qué año se abolió la esclavitud en Estados Unidos (13.ª enmienda)?|1865
+¿En qué año se inauguró el canal de Suez?|1869
+¿En qué año se inauguró el canal de Panamá?|1914
+¿En qué año se lanzaron las bombas atómicas sobre Japón?|1945
+¿En qué año salió Nelson Mandela de prisión?|1990
+¿En qué año ocurrió el accidente nuclear de Chernóbil?|1986
+¿En qué año se coronó a Carlomagno emperador?|800
+¿Cuántos años estuvo Nelson Mandela en prisión?|27|años
+¿Cuántos días duró la Segunda Guerra Mundial en Europa, aproximadamente (sep. 1939 – may. 1945)?|2075|días
+¿Cuántos presidentes ha tenido Estados Unidos hasta Joe Biden incluido?|46|presidentes

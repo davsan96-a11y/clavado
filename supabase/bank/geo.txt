@@ -102,3 +102,16 @@
 ¿Cuántos países atraviesa el río Danubio?|10|países
 ¿Cuántos kilómetros mide Chile de norte a sur, aproximadamente?|4300|km
 ¿Cuántos millones de habitantes tiene Italia, aproximadamente?|59|millones
+¿Cuántos países hay en la Unión Europea?|27|países
+¿Cuántos continentes se enseñan en España (modelo de 5)?|5|continentes
+¿Cuántos países miembros tiene la ONU?|193|países
+¿Cuántos millones de km² mide el desierto del Sáhara, aproximadamente?|9|millones de km²
+¿Cuántos millones de habitantes tiene Tokio (área metropolitana), aproximadamente?|37|millones
+¿Cuántos océanos hay en la Tierra?|5|océanos
+¿Cuántos metros mide el Aconcagua?|6961|metros
+¿Cuántos metros mide el Kilimanjaro?|5895|metros
+¿Cuántos kilómetros mide la Gran Muralla China, contando todos sus tramos, aproximadamente?|21000|km
+¿Cuántos metros mide de alto el Salto Ángel, aproximadamente?|979|metros
+¿Cuántos países hay en África?|54|países
+¿Cuántas islas forman Hawái (las principales)?|8|islas
+¿Cuántos grados de latitud tiene el Polo Norte?|90|grados

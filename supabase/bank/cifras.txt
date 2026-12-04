@@ -101,3 +101,18 @@
 ¿Cuántos meses tienen 31 días?|7|meses
 ¿Cuántos jugadores como máximo pueden jugar al parchís normal?|4|jugadores
 ¿Cuántos colores tiene el arcoíris?|7|colores
+¿Cuántos minutos tiene una semana?|10080|minutos
+¿Cuántos centímetros tiene un kilómetro?|100000|cm
+¿Cuántos gramos tiene una tonelada?|1000000|gramos
+¿Cuántos mililitros tiene un litro?|1000|ml
+¿Cuántas cartas tiene una baraja española de 40?|40|cartas
+¿Cuántas cartas tiene una baraja francesa (sin comodines)?|52|cartas
+¿Cuántos puntos tiene en total un dado de seis caras?|21|puntos
+¿Cuántas fichas tiene un dominó clásico?|28|fichas
+¿Cuántas casillas tiene un tablero de parchís para recorrer (vuelta completa)?|68|casillas
+¿Cuántos grados tiene una circunferencia?|360|grados
+¿Cuántos ceros tiene un billón (en español)?|12|ceros
+¿Cuántas caras tiene un cubo?|6|caras
+¿Cuántas teclas tiene un teclado de ordenador estándar, aproximadamente?|105|teclas
+¿Cuántos céntimos tiene un euro?|100|céntimos
+¿Cuántos días tiene febrero en un año no bisiesto?|28|días

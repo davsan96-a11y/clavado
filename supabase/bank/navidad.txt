@@ -103,3 +103,22 @@
 ¿Cuántos euros por décimo da el cuarto premio de la Lotería de Navidad?|20000|euros
 ¿Cuántos euros por décimo da el quinto premio de la Lotería de Navidad?|6000|euros
 ¿Qué día de diciembre es Nochevieja?|31|de diciembre
+¿Cuántos días hay entre Nochebuena y el Día de Reyes (del 24 de dic. al 6 de ene.)?|13|días
+¿Cuántos renos tiran del trineo de Papá Noel, contando a Rudolph?|9|renos
+¿Cuántos días tiene un calendario de Adviento típico?|24|días
+¿Cuántas velas tiene una corona de Adviento tradicional?|4|velas
+¿Cuántos euros da el Gordo por euro jugado?|20000|euros
+¿Cuántos números distintos tiene la Lotería de Navidad (del 00000 al 99999)?|100000|números
+¿Cuántos segundos hay entre cada campanada en la Puerta del Sol, aproximadamente?|3|segundos
+¿Cuántos días dura la Navidad según la canción «Los doce días de Navidad»?|12|días
+¿Cuántos metros medía el árbol de Navidad del Rockefeller Center de 2023, aproximadamente?|24|metros
+¿En qué año se emitieron por primera vez las campanadas por televisión en España?|1962
+¿En qué año se estrenó «Solo en casa»?|1990
+¿En qué año se estrenó «Pesadilla antes de Navidad»?|1993
+¿En qué año se estrenó «El Grinch» con Jim Carrey?|2000
+¿En qué año se estrenó «Love Actually»?|2003
+¿En qué año se publicó «Cuento de Navidad» de Dickens?|1843
+¿En qué año se publicó «All I Want for Christmas Is You»?|1994
+¿En qué año se emitió el primer discurso de Navidad del Rey en televisión en España?|1975
+¿Cuántos kilos de turrón se comen por persona en España en Navidad, aproximadamente?|1|kg
+¿En qué año celebró el Sorteo de Navidad su bicentenario?|2012

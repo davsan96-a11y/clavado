@@ -99,3 +99,26 @@
 ¿En qué año se estrenó Ratatouille?|2007
 ¿En qué año se estrenó Wall·E?|2008
 ¿En qué año se estrenó Encanto de Disney?|2021
+¿En qué año se estrenó «El Padrino»?|1972
+¿En qué año se estrenó «Tiburón»?|1975
+¿En qué año se estrenó «E.T., el extraterrestre»?|1982
+¿En qué año se estrenó «Regreso al futuro»?|1985
+¿En qué año se estrenó «Jurassic Park»?|1993
+¿En qué año se estrenó «El Rey León» de dibujos?|1994
+¿En qué año se estrenó «Matrix»?|1999
+¿En qué año se estrenó «Shrek»?|2001
+¿En qué año se estrenó «Buscando a Nemo»?|2003
+¿En qué año se estrenó «Avatar»?|2009
+¿En qué año se estrenó «Frozen»?|2013
+¿En qué año se estrenó la primera película de «Piratas del Caribe»?|2003
+¿En qué año se estrenó «Blancanieves y los siete enanitos» de Disney?|1937
+¿En qué año empezó a emitirse «Friends»?|1994
+¿En qué año empezó a emitirse «Los Simpson» como serie propia?|1989
+¿Cuántas películas tiene la saga principal de «Star Wars» (las tres trilogías)?|9|películas
+¿Cuántas películas tiene la saga de «Harry Potter»?|8|películas
+¿Cuántos Óscar ganó «Titanic»?|11|Óscar
+¿Cuántos Óscar ganó «El señor de los anillos: el retorno del rey»?|11|Óscar
+¿Cuántos minutos dura «Titanic», aproximadamente?|195|minutos
+¿Cuántas temporadas tiene «Friends»?|10|temporadas
+¿Cuántas temporadas tiene «Juego de tronos»?|8|temporadas
+¿Cuántos Goya ganó «Mar adentro»?|14|Goyas

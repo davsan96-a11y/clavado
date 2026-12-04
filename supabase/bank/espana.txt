@@ -100,3 +100,19 @@
 ¿En qué año se celebró la Exposición Universal de Barcelona con la Fuente Mágica de Montjuïc?|1929
 ¿En qué año se celebró la Exposición Internacional de Zaragoza?|2008
 ¿En qué año se inauguró la Ciudad de las Artes y las Ciencias de Valencia (el Hemisfèric)?|1998
+¿Cuántas islas principales forman las Canarias?|8|islas
+¿Cuántos millones de habitantes tiene España, aproximadamente?|49|millones
+¿Cuántos millones de habitantes tiene la Comunidad de Madrid, aproximadamente?|7|millones
+¿Cuántos kilómetros mide el río Tajo?|1007|km
+¿Cuántos kilómetros mide el río Ebro?|930|km
+¿Cuántos km² tiene España, aproximadamente?|506000|km²
+¿Cuántas lenguas cooficiales tiene España (además del castellano)?|4|lenguas
+¿Cuántos Mundiales de fútbol ha ganado la selección española masculina?|1|Mundial
+¿Cuántas Eurocopas ha ganado la selección española masculina?|4|Eurocopas
+¿En qué año se aprobó la Constitución española?|1978
+¿En qué año se celebró la Expo de Sevilla?|1992
+¿En qué año se inauguró el primer AVE Madrid-Sevilla?|1992
+¿En qué año se empezó a construir la Sagrada Familia?|1882
+¿En qué año entró el euro en circulación en España?|2002
+¿En qué año pintó Picasso el «Guernica»?|1937
+¿En qué año se inauguró el Guggenheim de Bilbao?|1997

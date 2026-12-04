@@ -98,3 +98,16 @@
 ¿Cuántas patas tiene una escolopendra común?|42|patas
 ¿Cuántas toneladas de comida come una ballena azul al día, aproximadamente?|4|toneladas
 ¿Cuántos brazos y tentáculos tiene un calamar en total?|10|tentáculos
+¿Cuántos estómagos (compartimentos) tiene una vaca?|4|compartimentos
+¿Cuántos meses dura el embarazo de una elefanta, aproximadamente?|22|meses
+¿Cuántos kilómetros por hora puede correr un guepardo, aproximadamente?|110|km/h
+¿Cuántos metros mide una ballena azul adulta, aproximadamente?|30|metros
+¿Cuántas toneladas puede pesar una ballena azul, aproximadamente?|150|toneladas
+¿Cuántos metros puede medir una jirafa, aproximadamente?|5,5|metros
+¿Cuántos años puede vivir una tortuga gigante de las Galápagos, aproximadamente?|150|años
+¿Cuántos ojos tienen la mayoría de las arañas?|8|ojos
+¿Cuántas vértebras cervicales tiene una jirafa?|7|vértebras
+¿Cuántos kilos pesa el cerebro humano adulto, aproximadamente?|1,4|kg
+¿Cuántos metros mide el intestino delgado humano, aproximadamente?|6|metros
+¿Cuántos días vive una abeja obrera en verano, aproximadamente?|40|días
+¿Cuántos huevos puede poner una gallina al año, aproximadamente?|300|huevos

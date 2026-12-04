@@ -99,3 +99,14 @@
 ¿Cuántos gramos pesa un balón de fútbol reglamentario, aproximadamente?|430|gramos
 ¿Cada cuántos años se celebran los Juegos Olímpicos de verano?|4|años
 ¿Cuántos sets hay que ganar para ganar un partido masculino de Grand Slam?|3|sets
+¿En qué año se celebraron los primeros Juegos Olímpicos modernos?|1896
+¿Cuántos jugadores tiene un equipo de baloncesto en pista?|5|jugadores
+¿Cuántos jugadores tiene un equipo de rugby XV en el campo?|15|jugadores
+¿Cuántos jugadores tiene un equipo de voleibol en pista?|6|jugadores
+¿Cuántos kilómetros tiene una maratón?|42,195|km
+¿Cuántos minutos dura un partido de fútbol sin prórroga?|90|minutos
+¿Cuántos minutos dura un partido de la NBA (sin prórroga)?|48|minutos
+¿Cuántos hoyos tiene un campo de golf estándar?|18|hoyos
+¿Cuántos Balones de Oro ganó Leo Messi?|8|Balones de Oro
+¿Cuántos centímetros mide de alto un aro de baloncesto (3,05 m)?|305|cm
+¿Cuántos bolos hay en una partida de bolos estándar?|10|bolos
