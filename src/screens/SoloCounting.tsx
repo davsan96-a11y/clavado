@@ -55,7 +55,7 @@ export function SoloCounting({ state, session, run, refresh }: PhaseProps) {
   }, [submit]);
 
   if (view === 'gray')
-    return <GrayScreen onTap={onTap} onHidden={onHidden} clock={state.settings.clock} zeroRef={zero} />;
+    return <GrayScreen onTap={onTap} onHidden={onHidden} clock={state.settings.clock} zeroRef={zero} target={target} />;
 
   if (view === 'ready') {
     return (

@@ -1,3 +1,4 @@
+import { formatTime } from '../src/lib/time';
 import { test, expect } from '@playwright/test';
 import { createRoom, joinRoom, newPlayer, shot, stateOf, tapAfter, waitPhase, type P } from './helpers';
 
@@ -71,6 +72,9 @@ test('partida completa todos a la vez: 1 anfitrión + 5 jugadores', async ({ bro
     [eva, target - 900],
   ]);
   await expect(dani.page.getByTestId('gray-screen')).toBeVisible({ timeout: 10000 });
+  // Recordatorio fijo de lo que hay que clavar (no el tiempo que corre)
+  await expect(dani.page.getByTestId('gray-target')).toContainText('Tienes que clavar');
+  await expect(dani.page.getByTestId('gray-target')).toContainText(formatTime(target));
   await shot(dani, '06-pantalla-gris');
   const daniZeroBefore = await dani.page.evaluate(() => (window as any).__clvDebug.zeroEpoch as number);
   await dani.page.reload();

@@ -27,12 +27,15 @@ export function GrayScreen({
   onHidden,
   clock = 'hidden',
   zeroRef,
+  target,
 }: {
   onTap: (t: number) => void;
   onHidden: () => void;
   /** Reto del 10: cronómetro visible, o que desaparece a los 3 s */
   clock?: 'hidden' | 'fade' | 'visible';
   zeroRef?: { current: number };
+  /** Tiempo que hay que clavar, como recordatorio fijo (no corre) */
+  target?: number;
 }) {
   const done = useRef(false);
   const digits = useRef<HTMLDivElement>(null);
@@ -87,6 +90,12 @@ export function GrayScreen({
       }}
       onContextMenu={(e) => e.preventDefault()}
     >
+      {target !== undefined && (
+        <div className="gray-target" data-testid="gray-target">
+          <span>Tienes que clavar</span>
+          <b>{formatTime(target)}</b>
+        </div>
+      )}
       {clock !== 'hidden' && (
         <div className="live-clock" ref={digits} data-testid="live-clock">
           00:00.000

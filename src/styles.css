@@ -1816,3 +1816,23 @@ p {
   grid-template-columns: 1fr 1fr;
   gap: 8px;
 }
+
+/* Recordatorio fijo del tiempo a clavar en la pantalla gris (no corre: no ayuda a contar) */
+.gray-target {
+  position: absolute;
+  top: calc(24px + env(safe-area-inset-top));
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  color: rgba(255, 255, 255, 0.55);
+  pointer-events: none;
+  font-size: 0.95rem;
+}
+.gray-target b {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.6rem;
+  color: rgba(255, 255, 255, 0.75);
+}
